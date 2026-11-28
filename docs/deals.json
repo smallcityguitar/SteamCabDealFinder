@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T14:39:33.166295+00:00",
+  "updated_at": "2026-11-28T23:02:57.441270+00:00",
   "min_discount": 60,
   "deals": [
     {
@@ -24,7 +24,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 86,
-      "review_count": 26127
+      "review_count": 26130
     },
     {
       "appid": "627270",
@@ -36,7 +36,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/627270/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 85,
-      "review_count": 6983
+      "review_count": 6984
     },
     {
       "appid": "263720",
@@ -72,7 +72,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/45760/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 90,
-      "review_count": 5300
+      "review_count": 5301
     },
     {
       "appid": "1041840",
@@ -96,7 +96,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1971870/header.jpg",
       "review_label": "Mostly Positive",
       "review_pct": 73,
-      "review_count": 17750
+      "review_count": 17755
     },
     {
       "appid": "976310,1054480,1273971,1449880",
@@ -108,7 +108,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 88706
+      "review_count": 88716
     },
     {
       "appid": "242700",
@@ -123,18 +123,6 @@
       "review_count": 3934
     },
     {
-      "appid": "999660",
-      "name": "SAMURAI SHODOWN NEOGEO COLLECTION",
-      "discount_pct": 85,
-      "final_price": "$5.99",
-      "original_price": "$39.99",
-      "url": "https://store.steampowered.com/app/999660/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/999660/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 81,
-      "review_count": 382
-    },
-    {
       "appid": "794580",
       "name": "SNK HEROINES Tag Team Frenzy",
       "discount_pct": 85,
@@ -145,6 +133,18 @@
       "review_label": "Mostly Positive",
       "review_pct": 72,
       "review_count": 909
+    },
+    {
+      "appid": "999660",
+      "name": "SAMURAI SHODOWN NEOGEO COLLECTION",
+      "discount_pct": 85,
+      "final_price": "$5.99",
+      "original_price": "$39.99",
+      "url": "https://store.steampowered.com/app/999660/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/999660/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 81,
+      "review_count": 382
     },
     {
       "appid": "571260",
@@ -204,7 +204,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/702110/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 90,
-      "review_count": 388
+      "review_count": 387
     },
     {
       "appid": "307780",
@@ -231,18 +231,6 @@
       "review_count": 2262
     },
     {
-      "appid": "661990",
-      "name": "Arcana Heart 3 LOVEMAX SIXSTARS!!!!!! XTEND",
-      "discount_pct": 80,
-      "final_price": "$5.99",
-      "original_price": "$29.99",
-      "url": "https://store.steampowered.com/app/661990/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/661990/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 85,
-      "review_count": 340
-    },
-    {
       "appid": "307780,347880,524620",
       "name": "Mortal Kombat XL",
       "discount_pct": 80,
@@ -252,7 +240,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780,347880,524620/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 40394
+      "review_count": 40402
     },
     {
       "appid": "493840",
@@ -267,16 +255,28 @@
       "review_count": 1425
     },
     {
-      "appid": "251470",
-      "name": "TowerFall Ascension",
+      "appid": "661990",
+      "name": "Arcana Heart 3 LOVEMAX SIXSTARS!!!!!! XTEND",
       "discount_pct": 80,
-      "final_price": "$2.99",
-      "original_price": "$14.99",
-      "url": "https://store.steampowered.com/app/251470/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/251470/header.jpg",
+      "final_price": "$5.99",
+      "original_price": "$29.99",
+      "url": "https://store.steampowered.com/app/661990/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/661990/header.jpg",
       "review_label": "Very Positive",
-      "review_pct": 94,
-      "review_count": 1783
+      "review_pct": 85,
+      "review_count": 340
+    },
+    {
+      "appid": "536560",
+      "name": "CHAOS CODE -NEW SIGN OF CATASTROPHE-",
+      "discount_pct": 80,
+      "final_price": "$3.99",
+      "original_price": "$19.99",
+      "url": "https://store.steampowered.com/app/536560/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/536560/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 90,
+      "review_count": 254
     },
     {
       "appid": "989550",
@@ -291,16 +291,16 @@
       "review_count": 296
     },
     {
-      "appid": "536560",
-      "name": "CHAOS CODE -NEW SIGN OF CATASTROPHE-",
+      "appid": "251470",
+      "name": "TowerFall Ascension",
       "discount_pct": 80,
-      "final_price": "$3.99",
-      "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/536560/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/536560/header.jpg",
+      "final_price": "$2.99",
+      "original_price": "$14.99",
+      "url": "https://store.steampowered.com/app/251470/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/251470/header.jpg",
       "review_label": "Very Positive",
-      "review_pct": 90,
-      "review_count": 254
+      "review_pct": 94,
+      "review_count": 1783
     },
     {
       "appid": "370460",
@@ -360,7 +360,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/2492040/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 81,
-      "review_count": 1742
+      "review_count": 1745
     },
     {
       "appid": "1498570",
@@ -372,19 +372,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1498570/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 84,
-      "review_count": 2806
-    },
-    {
-      "appid": "482450",
-      "name": "Nitroplus Blasterz: Heroines Infinite Duel",
-      "discount_pct": 75,
-      "final_price": "$4.99",
-      "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/482450/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/482450/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 91,
-      "review_count": 1077
+      "review_count": 2807
     },
     {
       "appid": "922500",
@@ -397,6 +385,18 @@
       "review_label": "Mostly Positive",
       "review_pct": 72,
       "review_count": 1679
+    },
+    {
+      "appid": "482450",
+      "name": "Nitroplus Blasterz: Heroines Infinite Duel",
+      "discount_pct": 75,
+      "final_price": "$4.99",
+      "original_price": "$19.99",
+      "url": "https://store.steampowered.com/app/482450/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/482450/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 91,
+      "review_count": 1077
     },
     {
       "appid": "1891090",
@@ -456,7 +456,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1372110/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 89,
-      "review_count": 6042
+      "review_count": 6044
     },
     {
       "appid": "1602010",
@@ -495,6 +495,18 @@
       "review_count": 1492
     },
     {
+      "appid": "1279920",
+      "name": "Cobra Kai: The Karate Kid Saga Continues",
+      "discount_pct": 70,
+      "final_price": "$5.99",
+      "original_price": "$19.99",
+      "url": "https://store.steampowered.com/app/1279920/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1279920/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 83,
+      "review_count": 420
+    },
+    {
       "appid": "586200",
       "name": "Street Fighter 30th Anniversary Collection",
       "discount_pct": 67,
@@ -504,7 +516,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/586200/header.jpg",
       "review_label": "Mixed",
       "review_pct": 69,
-      "review_count": 1364
+      "review_count": 1365
     },
     {
       "appid": "1685750",
@@ -540,7 +552,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1835240/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 92,
-      "review_count": 1876
+      "review_count": 1877
     },
     {
       "appid": "2634890",
@@ -564,7 +576,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/674940/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 94,
-      "review_count": 52700
+      "review_count": 52699
     },
     {
       "appid": "1659600",
