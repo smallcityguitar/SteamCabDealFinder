@@ -1,19 +1,7 @@
 {
-  "updated_at": "2026-11-30T17:36:19.917320+00:00",
+  "updated_at": "2026-12-01T08:00:55.401028+00:00",
   "min_discount": 60,
   "deals": [
-    {
-      "appid": "598450",
-      "name": "Slice, Dice & Rice",
-      "discount_pct": 91,
-      "final_price": "$0.89",
-      "original_price": "$9.99",
-      "url": "https://store.steampowered.com/app/598450/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/598450/header.jpg",
-      "review_label": "Mixed",
-      "review_pct": 64,
-      "review_count": 600
-    },
     {
       "appid": "976310",
       "name": "Mortal Kombat\u00a011",
@@ -24,7 +12,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 86,
-      "review_count": 26137
+      "review_count": 26139
     },
     {
       "appid": "627270",
@@ -36,7 +24,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/627270/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 85,
-      "review_count": 6986
+      "review_count": 6987
     },
     {
       "appid": "263720",
@@ -49,6 +37,30 @@
       "review_label": "Mostly Positive",
       "review_pct": 73,
       "review_count": 527
+    },
+    {
+      "appid": "1089930",
+      "name": "Aeon Must Die!",
+      "discount_pct": 90,
+      "final_price": "$1.99",
+      "original_price": "$19.99",
+      "url": "https://store.steampowered.com/app/1089930/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1089930/header.jpg",
+      "review_label": "Mixed",
+      "review_pct": 50,
+      "review_count": 102
+    },
+    {
+      "appid": "297740",
+      "name": "Overruled!",
+      "discount_pct": 90,
+      "final_price": "$1.29",
+      "original_price": "$12.99",
+      "url": "https://store.steampowered.com/app/297740/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/297740/header.jpg",
+      "review_label": "Mixed",
+      "review_pct": 60,
+      "review_count": 20
     },
     {
       "appid": "1465260",
@@ -72,7 +84,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/45760/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 90,
-      "review_count": 5304
+      "review_count": 5305
     },
     {
       "appid": "1041840",
@@ -84,7 +96,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1041840/header.jpg",
       "review_label": "Mostly Positive",
       "review_pct": 75,
-      "review_count": 1807
+      "review_count": 1808
     },
     {
       "appid": "1971870",
@@ -96,19 +108,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1971870/header.jpg",
       "review_label": "Mostly Positive",
       "review_pct": 73,
-      "review_count": 17764
-    },
-    {
-      "appid": "976310,1054480,1273971,1449880",
-      "name": "Mortal Kombat 11 Ultimate",
-      "discount_pct": 85,
-      "final_price": "$8.99",
-      "original_price": "$59.99",
-      "url": "https://store.steampowered.com/app/976310,1054480,1273971,1449880/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 88,
-      "review_count": 88750
+      "review_count": 17765
     },
     {
       "appid": "242700",
@@ -120,19 +120,19 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/242700/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 82,
-      "review_count": 3936
+      "review_count": 3937
     },
     {
-      "appid": "999660",
-      "name": "SAMURAI SHODOWN NEOGEO COLLECTION",
+      "appid": "976310,1054480,1273971,1449880",
+      "name": "Mortal Kombat 11 Ultimate",
       "discount_pct": 85,
-      "final_price": "$5.99",
-      "original_price": "$39.99",
-      "url": "https://store.steampowered.com/app/999660/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/999660/header.jpg",
+      "final_price": "$8.99",
+      "original_price": "$59.99",
+      "url": "https://store.steampowered.com/app/976310,1054480,1273971,1449880/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
       "review_label": "Very Positive",
-      "review_pct": 81,
-      "review_count": 382
+      "review_pct": 88,
+      "review_count": 88756
     },
     {
       "appid": "794580",
@@ -145,6 +145,18 @@
       "review_label": "Mostly Positive",
       "review_pct": 72,
       "review_count": 910
+    },
+    {
+      "appid": "999660",
+      "name": "SAMURAI SHODOWN NEOGEO COLLECTION",
+      "discount_pct": 85,
+      "final_price": "$5.99",
+      "original_price": "$39.99",
+      "url": "https://store.steampowered.com/app/999660/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/999660/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 81,
+      "review_count": 382
     },
     {
       "appid": "571260",
@@ -180,7 +192,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/366240/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 94,
-      "review_count": 942
+      "review_count": 944
     },
     {
       "appid": "702110",
@@ -216,7 +228,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 81,
-      "review_count": 11957
+      "review_count": 11958
     },
     {
       "appid": "702890",
@@ -240,31 +252,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780,347880,524620/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 40419
-    },
-    {
-      "appid": "727850",
-      "name": "ELDERBORN",
-      "discount_pct": 80,
-      "final_price": "$2.99",
-      "original_price": "$14.99",
-      "url": "https://store.steampowered.com/app/727850/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/727850/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 87,
-      "review_count": 1474
-    },
-    {
-      "appid": "661990",
-      "name": "Arcana Heart 3 LOVEMAX SIXSTARS!!!!!! XTEND",
-      "discount_pct": 80,
-      "final_price": "$5.99",
-      "original_price": "$29.99",
-      "url": "https://store.steampowered.com/app/661990/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/661990/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 85,
-      "review_count": 340
+      "review_count": 40426
     },
     {
       "appid": "493840",
@@ -279,6 +267,30 @@
       "review_count": 1426
     },
     {
+      "appid": "727850",
+      "name": "ELDERBORN",
+      "discount_pct": 80,
+      "final_price": "$2.99",
+      "original_price": "$14.99",
+      "url": "https://store.steampowered.com/app/727850/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/727850/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 87,
+      "review_count": 1473
+    },
+    {
+      "appid": "661990",
+      "name": "Arcana Heart 3 LOVEMAX SIXSTARS!!!!!! XTEND",
+      "discount_pct": 80,
+      "final_price": "$5.99",
+      "original_price": "$29.99",
+      "url": "https://store.steampowered.com/app/661990/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/661990/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 85,
+      "review_count": 342
+    },
+    {
       "appid": "536560",
       "name": "CHAOS CODE -NEW SIGN OF CATASTROPHE-",
       "discount_pct": 80,
@@ -289,30 +301,6 @@
       "review_label": "Very Positive",
       "review_pct": 90,
       "review_count": 254
-    },
-    {
-      "appid": "989550",
-      "name": "Million Arthur: Arcana Blood",
-      "discount_pct": 80,
-      "final_price": "$7.99",
-      "original_price": "$39.99",
-      "url": "https://store.steampowered.com/app/989550/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/989550/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 80,
-      "review_count": 296
-    },
-    {
-      "appid": "370460",
-      "name": "Arcana Heart 3 LOVE MAX!!!!!",
-      "discount_pct": 80,
-      "final_price": "$5.99",
-      "original_price": "$29.99",
-      "url": "https://store.steampowered.com/app/370460/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/370460/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 81,
-      "review_count": 320
     },
     {
       "appid": "251470",
@@ -327,28 +315,40 @@
       "review_count": 1782
     },
     {
-      "appid": "1051960",
-      "name": "Fly Punch Boom!",
+      "appid": "989550",
+      "name": "Million Arthur: Arcana Blood",
       "discount_pct": 80,
-      "final_price": "$2.99",
-      "original_price": "$14.99",
-      "url": "https://store.steampowered.com/app/1051960/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1051960/header.jpg",
+      "final_price": "$7.99",
+      "original_price": "$39.99",
+      "url": "https://store.steampowered.com/app/989550/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/989550/header.jpg",
       "review_label": "Very Positive",
-      "review_pct": 92,
-      "review_count": 139
+      "review_pct": 80,
+      "review_count": 296
     },
     {
-      "appid": "466110",
-      "name": "Shaolin vs Wutang",
+      "appid": "263620",
+      "name": "Mitsurugi Kamui Hikae",
       "discount_pct": 80,
       "final_price": "$1.99",
       "original_price": "$9.99",
-      "url": "https://store.steampowered.com/app/466110/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/466110/header.jpg",
+      "url": "https://store.steampowered.com/app/263620/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/263620/header.jpg",
       "review_label": "Very Positive",
-      "review_pct": 92,
-      "review_count": 960
+      "review_pct": 81,
+      "review_count": 1162
+    },
+    {
+      "appid": "370460",
+      "name": "Arcana Heart 3 LOVE MAX!!!!!",
+      "discount_pct": 80,
+      "final_price": "$5.99",
+      "original_price": "$29.99",
+      "url": "https://store.steampowered.com/app/370460/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/370460/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 81,
+      "review_count": 320
     },
     {
       "appid": "3061900",
@@ -361,6 +361,18 @@
       "review_label": "Very Positive",
       "review_pct": 90,
       "review_count": 168
+    },
+    {
+      "appid": "834450",
+      "name": "Roarr! The Adventures of Rampage Rex",
+      "discount_pct": 79,
+      "final_price": "$0.62",
+      "original_price": "$2.99",
+      "url": "https://store.steampowered.com/app/834450/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/834450/header.jpg",
+      "review_label": "Mixed",
+      "review_pct": 66,
+      "review_count": 54
     },
     {
       "appid": "356910",
@@ -384,7 +396,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/2492040/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 81,
-      "review_count": 1759
+      "review_count": 1761
     },
     {
       "appid": "1498570",
@@ -408,7 +420,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/482450/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 91,
-      "review_count": 1077
+      "review_count": 1079
     },
     {
       "appid": "922500",
@@ -420,7 +432,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/922500/header.jpg",
       "review_label": "Mostly Positive",
       "review_pct": 72,
-      "review_count": 1682
+      "review_count": 1683
     },
     {
       "appid": "1891090",
@@ -435,30 +447,6 @@
       "review_count": 393
     },
     {
-      "appid": "1217050",
-      "name": "Shaolin vs Wutang 2",
-      "discount_pct": 75,
-      "final_price": "$3.74",
-      "original_price": "$14.99",
-      "url": "https://store.steampowered.com/app/1217050/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1217050/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 87,
-      "review_count": 452
-    },
-    {
-      "appid": "449210",
-      "name": "Verdict Guilty - \uc720\uc8c4 \ud3c9\uacb0",
-      "discount_pct": 75,
-      "final_price": "$1.24",
-      "original_price": "$4.99",
-      "url": "https://store.steampowered.com/app/449210/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/449210/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 87,
-      "review_count": 636
-    },
-    {
       "appid": "1372110",
       "name": "JoJo's Bizarre Adventure: All-Star Battle R",
       "discount_pct": 72,
@@ -468,19 +456,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1372110/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 89,
-      "review_count": 6054
-    },
-    {
-      "appid": "1602010",
-      "name": "Persona 4 Arena Ultimax",
-      "discount_pct": 70,
-      "final_price": "$8.99",
-      "original_price": "$29.99",
-      "url": "https://store.steampowered.com/app/1602010/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1602010/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 87,
-      "review_count": 2626
+      "review_count": 6057
     },
     {
       "appid": "357190",
@@ -505,6 +481,18 @@
       "review_label": "Very Positive",
       "review_pct": 94,
       "review_count": 1492
+    },
+    {
+      "appid": "1279920",
+      "name": "Cobra Kai: The Karate Kid Saga Continues",
+      "discount_pct": 70,
+      "final_price": "$5.99",
+      "original_price": "$19.99",
+      "url": "https://store.steampowered.com/app/1279920/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1279920/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 83,
+      "review_count": 420
     },
     {
       "appid": "586200",
@@ -555,6 +543,18 @@
       "review_count": 1878
     },
     {
+      "appid": "1498740",
+      "name": "Troublemaker",
+      "discount_pct": 65,
+      "final_price": "$6.99",
+      "original_price": "$19.99",
+      "url": "https://store.steampowered.com/app/1498740/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1498740/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 89,
+      "review_count": 957
+    },
+    {
       "appid": "2634890",
       "name": "MARVEL vs. CAPCOM Fighting Collection: Arcade Classics",
       "discount_pct": 60,
@@ -564,7 +564,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/2634890/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 93,
-      "review_count": 1655
+      "review_count": 1658
     },
     {
       "appid": "674940",
@@ -576,7 +576,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/674940/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 94,
-      "review_count": 52701
+      "review_count": 52700
     },
     {
       "appid": "1659600",
@@ -589,18 +589,6 @@
       "review_label": "Very Positive",
       "review_pct": 87,
       "review_count": 805
-    },
-    {
-      "appid": "612930",
-      "name": "Fight of Gods",
-      "discount_pct": 60,
-      "final_price": "$5.99",
-      "original_price": "$14.99",
-      "url": "https://store.steampowered.com/app/612930/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/612930/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 84,
-      "review_count": 765
     }
   ]
 }
