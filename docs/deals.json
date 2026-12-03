@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T09:37:16.382695+00:00",
+  "updated_at": "2026-12-03T13:59:54.349701+00:00",
   "min_discount": 60,
   "deals": [
     {
@@ -12,7 +12,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 86,
-      "review_count": 26143
+      "review_count": 26147
     },
     {
       "appid": "627270",
@@ -24,7 +24,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/627270/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 85,
-      "review_count": 6990
+      "review_count": 6991
     },
     {
       "appid": "263720",
@@ -39,18 +39,6 @@
       "review_count": 527
     },
     {
-      "appid": "1089930",
-      "name": "Aeon Must Die!",
-      "discount_pct": 90,
-      "final_price": "$1.99",
-      "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/1089930/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1089930/header.jpg",
-      "review_label": "Mixed",
-      "review_pct": 50,
-      "review_count": 102
-    },
-    {
       "appid": "297740",
       "name": "Overruled!",
       "discount_pct": 90,
@@ -61,6 +49,18 @@
       "review_label": "Mixed",
       "review_pct": 60,
       "review_count": 20
+    },
+    {
+      "appid": "1089930",
+      "name": "Aeon Must Die!",
+      "discount_pct": 90,
+      "final_price": "$1.99",
+      "original_price": "$19.99",
+      "url": "https://store.steampowered.com/app/1089930/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1089930/header.jpg",
+      "review_label": "Mixed",
+      "review_pct": 50,
+      "review_count": 102
     },
     {
       "appid": "1465260",
@@ -96,7 +96,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1041840/header.jpg",
       "review_label": "Mostly Positive",
       "review_pct": 75,
-      "review_count": 1809
+      "review_count": 1810
     },
     {
       "appid": "1971870",
@@ -108,7 +108,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1971870/header.jpg",
       "review_label": "Mostly Positive",
       "review_pct": 73,
-      "review_count": 17769
+      "review_count": 17774
     },
     {
       "appid": "976310,1054480,1273971,1449880",
@@ -120,7 +120,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 88769
+      "review_count": 88791
     },
     {
       "appid": "242700",
@@ -132,19 +132,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/242700/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 82,
-      "review_count": 3938
-    },
-    {
-      "appid": "1244950",
-      "name": "Battletoads",
-      "discount_pct": 85,
-      "final_price": "$2.99",
-      "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/1244950/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1244950/header.jpg",
-      "review_label": "Mixed",
-      "review_pct": 64,
-      "review_count": 720
+      "review_count": 3939
     },
     {
       "appid": "2270970",
@@ -168,7 +156,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 81,
-      "review_count": 11958
+      "review_count": 11961
     },
     {
       "appid": "702890",
@@ -192,7 +180,19 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780,347880,524620/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 40428
+      "review_count": 40440
+    },
+    {
+      "appid": "661990",
+      "name": "Arcana Heart 3 LOVEMAX SIXSTARS!!!!!! XTEND",
+      "discount_pct": 80,
+      "final_price": "$5.99",
+      "original_price": "$29.99",
+      "url": "https://store.steampowered.com/app/661990/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/661990/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 85,
+      "review_count": 343
     },
     {
       "appid": "493840",
@@ -207,40 +207,16 @@
       "review_count": 1426
     },
     {
-      "appid": "661990",
-      "name": "Arcana Heart 3 LOVEMAX SIXSTARS!!!!!! XTEND",
+      "appid": "370460",
+      "name": "Arcana Heart 3 LOVE MAX!!!!!",
       "discount_pct": 80,
       "final_price": "$5.99",
       "original_price": "$29.99",
-      "url": "https://store.steampowered.com/app/661990/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/661990/header.jpg",
+      "url": "https://store.steampowered.com/app/370460/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/370460/header.jpg",
       "review_label": "Very Positive",
-      "review_pct": 85,
-      "review_count": 342
-    },
-    {
-      "appid": "536560",
-      "name": "CHAOS CODE -NEW SIGN OF CATASTROPHE-",
-      "discount_pct": 80,
-      "final_price": "$3.99",
-      "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/536560/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/536560/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 90,
-      "review_count": 254
-    },
-    {
-      "appid": "989550",
-      "name": "Million Arthur: Arcana Blood",
-      "discount_pct": 80,
-      "final_price": "$7.99",
-      "original_price": "$39.99",
-      "url": "https://store.steampowered.com/app/989550/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/989550/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 80,
-      "review_count": 296
+      "review_pct": 81,
+      "review_count": 320
     },
     {
       "appid": "727850",
@@ -255,6 +231,18 @@
       "review_count": 1474
     },
     {
+      "appid": "536560",
+      "name": "CHAOS CODE -NEW SIGN OF CATASTROPHE-",
+      "discount_pct": 80,
+      "final_price": "$3.99",
+      "original_price": "$19.99",
+      "url": "https://store.steampowered.com/app/536560/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/536560/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 90,
+      "review_count": 255
+    },
+    {
       "appid": "251470",
       "name": "TowerFall Ascension",
       "discount_pct": 80,
@@ -265,18 +253,6 @@
       "review_label": "Very Positive",
       "review_pct": 94,
       "review_count": 1782
-    },
-    {
-      "appid": "370460",
-      "name": "Arcana Heart 3 LOVE MAX!!!!!",
-      "discount_pct": 80,
-      "final_price": "$5.99",
-      "original_price": "$29.99",
-      "url": "https://store.steampowered.com/app/370460/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/370460/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 81,
-      "review_count": 320
     },
     {
       "appid": "263620",
@@ -384,7 +360,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1372110/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 89,
-      "review_count": 6063
+      "review_count": 6068
     },
     {
       "appid": "540870",
@@ -408,7 +384,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/357190/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 92,
-      "review_count": 4260
+      "review_count": 4262
     },
     {
       "appid": "1279920",
@@ -468,7 +444,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1835240/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 92,
-      "review_count": 1878
+      "review_count": 1879
     },
     {
       "appid": "1498740",
@@ -480,7 +456,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1498740/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 89,
-      "review_count": 957
+      "review_count": 958
     },
     {
       "appid": "2634890",
@@ -504,7 +480,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/674940/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 94,
-      "review_count": 52702
+      "review_count": 52703
     },
     {
       "appid": "1659600",
@@ -517,18 +493,6 @@
       "review_label": "Very Positive",
       "review_pct": 87,
       "review_count": 807
-    },
-    {
-      "appid": "594680",
-      "name": "Shuyan Saga\u2122",
-      "discount_pct": 60,
-      "final_price": "$5.99",
-      "original_price": "$14.99",
-      "url": "https://store.steampowered.com/app/594680/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/594680/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 86,
-      "review_count": 261
     }
   ]
 }
