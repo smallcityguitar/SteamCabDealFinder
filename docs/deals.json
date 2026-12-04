@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T09:21:32.079614+00:00",
+  "updated_at": "2026-12-04T19:59:35.228270+00:00",
   "min_discount": 60,
   "deals": [
     {
@@ -12,7 +12,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 86,
-      "review_count": 26149
+      "review_count": 26152
     },
     {
       "appid": "627270",
@@ -24,7 +24,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/627270/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 85,
-      "review_count": 6991
+      "review_count": 6992
     },
     {
       "appid": "263720",
@@ -37,18 +37,6 @@
       "review_label": "Mostly Positive",
       "review_pct": 74,
       "review_count": 527
-    },
-    {
-      "appid": "1089930",
-      "name": "Aeon Must Die!",
-      "discount_pct": 90,
-      "final_price": "$1.99",
-      "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/1089930/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1089930/header.jpg",
-      "review_label": "Mixed",
-      "review_pct": 50,
-      "review_count": 102
     },
     {
       "appid": "297740",
@@ -75,18 +63,6 @@
       "review_count": 208
     },
     {
-      "appid": "1041840",
-      "name": "Fight Angel Special Edition",
-      "discount_pct": 87,
-      "final_price": "$2.59",
-      "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/1041840/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1041840/header.jpg",
-      "review_label": "Mostly Positive",
-      "review_pct": 75,
-      "review_count": 1812
-    },
-    {
       "appid": "1971870",
       "name": "Mortal Kombat 1",
       "discount_pct": 85,
@@ -96,7 +72,19 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1971870/header.jpg",
       "review_label": "Mostly Positive",
       "review_pct": 73,
-      "review_count": 17780
+      "review_count": 17784
+    },
+    {
+      "appid": "976310,1054480,1273971,1449880",
+      "name": "Mortal Kombat 11 Ultimate",
+      "discount_pct": 85,
+      "final_price": "$8.99",
+      "original_price": "$59.99",
+      "url": "https://store.steampowered.com/app/976310,1054480,1273971,1449880/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 88,
+      "review_count": 88809
     },
     {
       "appid": "242700",
@@ -109,18 +97,6 @@
       "review_label": "Very Positive",
       "review_pct": 82,
       "review_count": 3941
-    },
-    {
-      "appid": "976310,1054480,1273971,1449880",
-      "name": "Mortal Kombat 11 Ultimate",
-      "discount_pct": 85,
-      "final_price": "$8.99",
-      "original_price": "$59.99",
-      "url": "https://store.steampowered.com/app/976310,1054480,1273971,1449880/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 88,
-      "review_count": 88802
     },
     {
       "appid": "2270970",
@@ -144,7 +120,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 81,
-      "review_count": 11963
+      "review_count": 11966
     },
     {
       "appid": "307780,347880,524620",
@@ -156,7 +132,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780,347880,524620/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 40448
+      "review_count": 40452
     },
     {
       "appid": "727850",
@@ -193,18 +169,6 @@
       "review_label": "Very Positive",
       "review_pct": 81,
       "review_count": 1163
-    },
-    {
-      "appid": "3061900",
-      "name": "Revenge of the Boxer: Moscow Criminality",
-      "discount_pct": 80,
-      "final_price": "$0.99",
-      "original_price": "$4.99",
-      "url": "https://store.steampowered.com/app/3061900/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3061900/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 90,
-      "review_count": 168
     },
     {
       "appid": "292480",
@@ -267,18 +231,6 @@
       "review_count": 29
     },
     {
-      "appid": "1279920",
-      "name": "Cobra Kai: The Karate Kid Saga Continues",
-      "discount_pct": 70,
-      "final_price": "$5.99",
-      "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/1279920/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1279920/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 83,
-      "review_count": 420
-    },
-    {
       "appid": "3717070",
       "name": "WWE 2K26",
       "discount_pct": 67,
@@ -288,7 +240,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3717070/header.jpg",
       "review_label": "Mixed",
       "review_pct": 56,
-      "review_count": 1981
+      "review_count": 1984
     },
     {
       "appid": "1087440",
@@ -312,7 +264,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1835240/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 92,
-      "review_count": 1879
+      "review_count": 1880
     },
     {
       "appid": "1498740",
@@ -375,18 +327,6 @@
       "review_count": 594
     },
     {
-      "appid": "594680",
-      "name": "Shuyan Saga\u2122",
-      "discount_pct": 60,
-      "final_price": "$5.99",
-      "original_price": "$14.99",
-      "url": "https://store.steampowered.com/app/594680/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/594680/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 86,
-      "review_count": 261
-    },
-    {
       "appid": "1185330",
       "name": "Blades of Gory",
       "discount_pct": 60,
@@ -397,6 +337,18 @@
       "review_label": "Mixed",
       "review_pct": 55,
       "review_count": 29
+    },
+    {
+      "appid": "594680",
+      "name": "Shuyan Saga\u2122",
+      "discount_pct": 60,
+      "final_price": "$5.99",
+      "original_price": "$14.99",
+      "url": "https://store.steampowered.com/app/594680/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/594680/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 86,
+      "review_count": 261
     }
   ]
 }
