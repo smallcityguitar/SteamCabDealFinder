@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T13:59:54.349701+00:00",
+  "updated_at": "2026-12-04T09:21:32.079614+00:00",
   "min_discount": 60,
   "deals": [
     {
@@ -12,7 +12,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 86,
-      "review_count": 26147
+      "review_count": 26149
     },
     {
       "appid": "627270",
@@ -35,20 +35,8 @@
       "url": "https://store.steampowered.com/app/263720/",
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/263720/header.jpg",
       "review_label": "Mostly Positive",
-      "review_pct": 73,
+      "review_pct": 74,
       "review_count": 527
-    },
-    {
-      "appid": "297740",
-      "name": "Overruled!",
-      "discount_pct": 90,
-      "final_price": "$1.29",
-      "original_price": "$12.99",
-      "url": "https://store.steampowered.com/app/297740/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/297740/header.jpg",
-      "review_label": "Mixed",
-      "review_pct": 60,
-      "review_count": 20
     },
     {
       "appid": "1089930",
@@ -63,6 +51,18 @@
       "review_count": 102
     },
     {
+      "appid": "297740",
+      "name": "Overruled!",
+      "discount_pct": 90,
+      "final_price": "$1.29",
+      "original_price": "$12.99",
+      "url": "https://store.steampowered.com/app/297740/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/297740/header.jpg",
+      "review_label": "Mixed",
+      "review_pct": 60,
+      "review_count": 20
+    },
+    {
       "appid": "1465260",
       "name": "Cyberpunk SFX",
       "discount_pct": 88,
@@ -75,18 +75,6 @@
       "review_count": 208
     },
     {
-      "appid": "45760",
-      "name": "Ultra Street Fighter\u00ae IV",
-      "discount_pct": 87,
-      "final_price": "$3.89",
-      "original_price": "$29.99",
-      "url": "https://store.steampowered.com/app/45760/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/45760/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 90,
-      "review_count": 5307
-    },
-    {
       "appid": "1041840",
       "name": "Fight Angel Special Edition",
       "discount_pct": 87,
@@ -96,7 +84,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1041840/header.jpg",
       "review_label": "Mostly Positive",
       "review_pct": 75,
-      "review_count": 1810
+      "review_count": 1812
     },
     {
       "appid": "1971870",
@@ -108,19 +96,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1971870/header.jpg",
       "review_label": "Mostly Positive",
       "review_pct": 73,
-      "review_count": 17774
-    },
-    {
-      "appid": "976310,1054480,1273971,1449880",
-      "name": "Mortal Kombat 11 Ultimate",
-      "discount_pct": 85,
-      "final_price": "$8.99",
-      "original_price": "$59.99",
-      "url": "https://store.steampowered.com/app/976310,1054480,1273971,1449880/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 88,
-      "review_count": 88791
+      "review_count": 17780
     },
     {
       "appid": "242700",
@@ -132,7 +108,19 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/242700/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 82,
-      "review_count": 3939
+      "review_count": 3941
+    },
+    {
+      "appid": "976310,1054480,1273971,1449880",
+      "name": "Mortal Kombat 11 Ultimate",
+      "discount_pct": 85,
+      "final_price": "$8.99",
+      "original_price": "$59.99",
+      "url": "https://store.steampowered.com/app/976310,1054480,1273971,1449880/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 88,
+      "review_count": 88802
     },
     {
       "appid": "2270970",
@@ -156,19 +144,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 81,
-      "review_count": 11961
-    },
-    {
-      "appid": "702890",
-      "name": "BlazBlue: Cross Tag Battle",
-      "discount_pct": 80,
-      "final_price": "$3.99",
-      "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/702890/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/702890/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 82,
-      "review_count": 2262
+      "review_count": 11963
     },
     {
       "appid": "307780,347880,524620",
@@ -180,43 +156,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780,347880,524620/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 40440
-    },
-    {
-      "appid": "661990",
-      "name": "Arcana Heart 3 LOVEMAX SIXSTARS!!!!!! XTEND",
-      "discount_pct": 80,
-      "final_price": "$5.99",
-      "original_price": "$29.99",
-      "url": "https://store.steampowered.com/app/661990/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/661990/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 85,
-      "review_count": 343
-    },
-    {
-      "appid": "493840",
-      "name": "Marvel vs. Capcom: Infinite",
-      "discount_pct": 80,
-      "final_price": "$7.99",
-      "original_price": "$39.99",
-      "url": "https://store.steampowered.com/app/493840/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/493840/header.jpg",
-      "review_label": "Mixed",
-      "review_pct": 66,
-      "review_count": 1426
-    },
-    {
-      "appid": "370460",
-      "name": "Arcana Heart 3 LOVE MAX!!!!!",
-      "discount_pct": 80,
-      "final_price": "$5.99",
-      "original_price": "$29.99",
-      "url": "https://store.steampowered.com/app/370460/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/370460/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 81,
-      "review_count": 320
+      "review_count": 40448
     },
     {
       "appid": "727850",
@@ -228,19 +168,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/727850/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 87,
-      "review_count": 1474
-    },
-    {
-      "appid": "536560",
-      "name": "CHAOS CODE -NEW SIGN OF CATASTROPHE-",
-      "discount_pct": 80,
-      "final_price": "$3.99",
-      "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/536560/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/536560/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 90,
-      "review_count": 255
+      "review_count": 1475
     },
     {
       "appid": "251470",
@@ -264,7 +192,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/263620/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 81,
-      "review_count": 1162
+      "review_count": 1163
     },
     {
       "appid": "3061900",
@@ -291,16 +219,16 @@
       "review_count": 266
     },
     {
-      "appid": "96900",
-      "name": "Slam Bolt Scrappers",
-      "discount_pct": 80,
-      "final_price": "$0.99",
-      "original_price": "$4.99",
-      "url": "https://store.steampowered.com/app/96900/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/96900/header.jpg",
-      "review_label": "Mixed",
-      "review_pct": 60,
-      "review_count": 20
+      "appid": "1230340",
+      "name": "The Sperminator: Rescuing Tzar Vlad",
+      "discount_pct": 79,
+      "final_price": "$0.62",
+      "original_price": "$2.99",
+      "url": "https://store.steampowered.com/app/1230340/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1230340/header.jpg",
+      "review_label": "Mostly Positive",
+      "review_pct": 79,
+      "review_count": 34
     },
     {
       "appid": "834450",
@@ -315,52 +243,16 @@
       "review_count": 54
     },
     {
-      "appid": "1230340",
-      "name": "The Sperminator: Rescuing Tzar Vlad",
-      "discount_pct": 79,
-      "final_price": "$0.62",
-      "original_price": "$2.99",
-      "url": "https://store.steampowered.com/app/1230340/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1230340/header.jpg",
-      "review_label": "Mostly Positive",
-      "review_pct": 79,
-      "review_count": 34
-    },
-    {
-      "appid": "356910",
-      "name": "Battle Fantasia -Revised Edition-",
-      "discount_pct": 77,
-      "final_price": "$3.44",
-      "original_price": "$14.99",
-      "url": "https://store.steampowered.com/app/356910/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/356910/header.jpg",
-      "review_label": "Mostly Positive",
-      "review_pct": 70,
-      "review_count": 202
-    },
-    {
-      "appid": "922500",
-      "name": "KILL la KILL -IF",
+      "appid": "1282760",
+      "name": "Mad Streets",
       "discount_pct": 75,
-      "final_price": "$4.99",
-      "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/922500/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/922500/header.jpg",
-      "review_label": "Mostly Positive",
-      "review_pct": 72,
-      "review_count": 1685
-    },
-    {
-      "appid": "1372110",
-      "name": "JoJo's Bizarre Adventure: All-Star Battle R",
-      "discount_pct": 72,
-      "final_price": "$19.59",
-      "original_price": "$69.99",
-      "url": "https://store.steampowered.com/app/1372110/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1372110/header.jpg",
+      "final_price": "$3.74",
+      "original_price": "$14.99",
+      "url": "https://store.steampowered.com/app/1282760/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1282760/header.jpg",
       "review_label": "Very Positive",
-      "review_pct": 89,
-      "review_count": 6068
+      "review_pct": 84,
+      "review_count": 201
     },
     {
       "appid": "540870",
@@ -375,18 +267,6 @@
       "review_count": 29
     },
     {
-      "appid": "357190",
-      "name": "ULTIMATE MARVEL VS. CAPCOM 3",
-      "discount_pct": 70,
-      "final_price": "$7.49",
-      "original_price": "$24.99",
-      "url": "https://store.steampowered.com/app/357190/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/357190/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 92,
-      "review_count": 4262
-    },
-    {
       "appid": "1279920",
       "name": "Cobra Kai: The Karate Kid Saga Continues",
       "discount_pct": 70,
@@ -399,28 +279,16 @@
       "review_count": 420
     },
     {
-      "appid": "586200",
-      "name": "Street Fighter 30th Anniversary Collection",
+      "appid": "3717070",
+      "name": "WWE 2K26",
       "discount_pct": 67,
-      "final_price": "$9.89",
-      "original_price": "$29.99",
-      "url": "https://store.steampowered.com/app/586200/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/586200/header.jpg",
+      "final_price": "$23.09",
+      "original_price": "$69.99",
+      "url": "https://store.steampowered.com/app/3717070/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3717070/header.jpg",
       "review_label": "Mixed",
-      "review_pct": 69,
-      "review_count": 1365
-    },
-    {
-      "appid": "1685750",
-      "name": "Capcom Fighting Collection",
-      "discount_pct": 67,
-      "final_price": "$9.89",
-      "original_price": "$29.99",
-      "url": "https://store.steampowered.com/app/1685750/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1685750/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 91,
-      "review_count": 831
+      "review_pct": 56,
+      "review_count": 1981
     },
     {
       "appid": "1087440",
@@ -456,31 +324,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1498740/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 89,
-      "review_count": 958
-    },
-    {
-      "appid": "2634890",
-      "name": "MARVEL vs. CAPCOM Fighting Collection: Arcade Classics",
-      "discount_pct": 60,
-      "final_price": "$19.99",
-      "original_price": "$49.99",
-      "url": "https://store.steampowered.com/app/2634890/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/2634890/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 93,
-      "review_count": 1659
-    },
-    {
-      "appid": "674940",
-      "name": "Stick Fight: The Game",
-      "discount_pct": 60,
-      "final_price": "$1.99",
-      "original_price": "$4.99",
-      "url": "https://store.steampowered.com/app/674940/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/674940/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 94,
-      "review_count": 52703
+      "review_count": 959
     },
     {
       "appid": "1659600",
@@ -493,6 +337,66 @@
       "review_label": "Very Positive",
       "review_pct": 87,
       "review_count": 807
+    },
+    {
+      "appid": "674940",
+      "name": "Stick Fight: The Game",
+      "discount_pct": 60,
+      "final_price": "$1.99",
+      "original_price": "$4.99",
+      "url": "https://store.steampowered.com/app/674940/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/674940/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 94,
+      "review_count": 52702
+    },
+    {
+      "appid": "578620",
+      "name": "GORN",
+      "discount_pct": 60,
+      "final_price": "$7.99",
+      "original_price": "$19.99",
+      "url": "https://store.steampowered.com/app/578620/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/578620/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 94,
+      "review_count": 6390
+    },
+    {
+      "appid": "1947070",
+      "name": "Broken Edge",
+      "discount_pct": 60,
+      "final_price": "$5.99",
+      "original_price": "$14.99",
+      "url": "https://store.steampowered.com/app/1947070/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1947070/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 85,
+      "review_count": 594
+    },
+    {
+      "appid": "594680",
+      "name": "Shuyan Saga\u2122",
+      "discount_pct": 60,
+      "final_price": "$5.99",
+      "original_price": "$14.99",
+      "url": "https://store.steampowered.com/app/594680/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/594680/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 86,
+      "review_count": 261
+    },
+    {
+      "appid": "1185330",
+      "name": "Blades of Gory",
+      "discount_pct": 60,
+      "final_price": "$4.10",
+      "original_price": "$10.25",
+      "url": "https://store.steampowered.com/app/1185330/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1185330/header.jpg",
+      "review_label": "Mixed",
+      "review_pct": 55,
+      "review_count": 29
     }
   ]
 }
