@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T19:59:35.228270+00:00",
+  "updated_at": "2026-12-05T04:55:32.754984+00:00",
   "min_discount": 60,
   "deals": [
     {
@@ -12,7 +12,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 86,
-      "review_count": 26152
+      "review_count": 26153
     },
     {
       "appid": "627270",
@@ -24,7 +24,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/627270/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 85,
-      "review_count": 6992
+      "review_count": 6994
     },
     {
       "appid": "263720",
@@ -72,7 +72,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1971870/header.jpg",
       "review_label": "Mostly Positive",
       "review_pct": 73,
-      "review_count": 17784
+      "review_count": 17785
     },
     {
       "appid": "976310,1054480,1273971,1449880",
@@ -84,7 +84,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 88809
+      "review_count": 88819
     },
     {
       "appid": "242700",
@@ -120,7 +120,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 81,
-      "review_count": 11966
+      "review_count": 11967
     },
     {
       "appid": "307780,347880,524620",
@@ -132,7 +132,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780,347880,524620/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 40452
+      "review_count": 40454
     },
     {
       "appid": "727850",
@@ -183,18 +183,6 @@
       "review_count": 266
     },
     {
-      "appid": "1230340",
-      "name": "The Sperminator: Rescuing Tzar Vlad",
-      "discount_pct": 79,
-      "final_price": "$0.62",
-      "original_price": "$2.99",
-      "url": "https://store.steampowered.com/app/1230340/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1230340/header.jpg",
-      "review_label": "Mostly Positive",
-      "review_pct": 79,
-      "review_count": 34
-    },
-    {
       "appid": "834450",
       "name": "Roarr! The Adventures of Rampage Rex",
       "discount_pct": 79,
@@ -205,6 +193,18 @@
       "review_label": "Mixed",
       "review_pct": 66,
       "review_count": 54
+    },
+    {
+      "appid": "1230340",
+      "name": "The Sperminator: Rescuing Tzar Vlad",
+      "discount_pct": 79,
+      "final_price": "$0.62",
+      "original_price": "$2.99",
+      "url": "https://store.steampowered.com/app/1230340/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1230340/header.jpg",
+      "review_label": "Mostly Positive",
+      "review_pct": 79,
+      "review_count": 34
     },
     {
       "appid": "1282760",
@@ -240,7 +240,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3717070/header.jpg",
       "review_label": "Mixed",
       "review_pct": 56,
-      "review_count": 1984
+      "review_count": 1987
     },
     {
       "appid": "1087440",
@@ -288,7 +288,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1659600/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 87,
-      "review_count": 807
+      "review_count": 808
     },
     {
       "appid": "674940",
