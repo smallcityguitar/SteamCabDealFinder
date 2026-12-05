@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-05T14:49:03.824645+00:00",
+  "updated_at": "2026-12-05T23:33:00.132581+00:00",
   "min_discount": 60,
   "deals": [
+    {
+      "appid": "1470750",
+      "name": "MAGIC POT&TER BATTLEGROUNDS",
+      "discount_pct": 95,
+      "final_price": "$9.99",
+      "original_price": "$199.99",
+      "url": "https://store.steampowered.com/app/1470750/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1470750/header.jpg",
+      "review_label": null,
+      "review_pct": null,
+      "review_count": 0
+    },
     {
       "appid": "976310",
       "name": "Mortal Kombat\u00a011",
@@ -12,7 +24,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 86,
-      "review_count": 26157
+      "review_count": 26156
     },
     {
       "appid": "627270",
@@ -24,7 +36,19 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/627270/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 85,
-      "review_count": 6996
+      "review_count": 6995
+    },
+    {
+      "appid": "971690",
+      "name": "Cake Bash",
+      "discount_pct": 90,
+      "final_price": "$1.99",
+      "original_price": "$19.99",
+      "url": "https://store.steampowered.com/app/971690/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/971690/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 85,
+      "review_count": 562
     },
     {
       "appid": "263720",
@@ -63,6 +87,18 @@
       "review_count": 208
     },
     {
+      "appid": "1641600",
+      "name": "Made to be Crushed",
+      "discount_pct": 88,
+      "final_price": "$0.71",
+      "original_price": "$5.99",
+      "url": "https://store.steampowered.com/app/1641600/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1641600/header.jpg",
+      "review_label": null,
+      "review_pct": null,
+      "review_count": 0
+    },
+    {
       "appid": "1971870",
       "name": "Mortal Kombat 1",
       "discount_pct": 85,
@@ -72,7 +108,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1971870/header.jpg",
       "review_label": "Mostly Positive",
       "review_pct": 73,
-      "review_count": 17787
+      "review_count": 17788
     },
     {
       "appid": "976310,1054480,1273971,1449880",
@@ -84,7 +120,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 88828
+      "review_count": 88831
     },
     {
       "appid": "242700",
@@ -132,7 +168,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780,347880,524620/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 40457
+      "review_count": 40459
     },
     {
       "appid": "727850",
@@ -144,7 +180,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/727850/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 87,
-      "review_count": 1475
+      "review_count": 1476
     },
     {
       "appid": "251470",
@@ -216,7 +252,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1282760/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 84,
-      "review_count": 201
+      "review_count": 202
     },
     {
       "appid": "540870",
@@ -231,6 +267,18 @@
       "review_count": 29
     },
     {
+      "appid": "1770190",
+      "name": "Drunken Fist 2: Zombie Hangover",
+      "discount_pct": 70,
+      "final_price": "$2.39",
+      "original_price": "$7.99",
+      "url": "https://store.steampowered.com/app/1770190/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1770190/header.jpg",
+      "review_label": null,
+      "review_pct": null,
+      "review_count": 0
+    },
+    {
       "appid": "3717070",
       "name": "WWE 2K26",
       "discount_pct": 67,
@@ -240,7 +288,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3717070/header.jpg",
       "review_label": "Mixed",
       "review_pct": 56,
-      "review_count": 1988
+      "review_count": 1989
     },
     {
       "appid": "1087440",
@@ -255,6 +303,18 @@
       "review_count": 58
     },
     {
+      "appid": "2702100",
+      "name": "Savage Warriors",
+      "discount_pct": 67,
+      "final_price": "$1.97",
+      "original_price": "$5.99",
+      "url": "https://store.steampowered.com/app/2702100/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/2702100/header.jpg",
+      "review_label": null,
+      "review_pct": null,
+      "review_count": 0
+    },
+    {
       "appid": "1835240",
       "name": "Spiritfall",
       "discount_pct": 66,
@@ -267,16 +327,16 @@
       "review_count": 1880
     },
     {
-      "appid": "1498740",
-      "name": "Troublemaker",
+      "appid": "3811350",
+      "name": "Real Boxing 2: Remastered",
       "discount_pct": 65,
-      "final_price": "$6.99",
-      "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/1498740/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1498740/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 89,
-      "review_count": 959
+      "final_price": "$3.49",
+      "original_price": "$9.99",
+      "url": "https://store.steampowered.com/app/3811350/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3811350/header.jpg",
+      "review_label": "Mostly Negative",
+      "review_pct": 38,
+      "review_count": 18
     },
     {
       "appid": "1659600",
@@ -289,18 +349,6 @@
       "review_label": "Very Positive",
       "review_pct": 87,
       "review_count": 808
-    },
-    {
-      "appid": "674940",
-      "name": "Stick Fight: The Game",
-      "discount_pct": 60,
-      "final_price": "$1.99",
-      "original_price": "$4.99",
-      "url": "https://store.steampowered.com/app/674940/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/674940/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 94,
-      "review_count": 52703
     },
     {
       "appid": "578620",
