@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T04:32:41.282276+00:00",
+  "updated_at": "2026-12-06T14:47:38.874182+00:00",
   "min_discount": 60,
   "deals": [
     {
@@ -24,7 +24,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 86,
-      "review_count": 26156
+      "review_count": 26157
     },
     {
       "appid": "627270",
@@ -48,7 +48,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/971690/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 85,
-      "review_count": 562
+      "review_count": 563
     },
     {
       "appid": "263720",
@@ -108,7 +108,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1971870/header.jpg",
       "review_label": "Mostly Positive",
       "review_pct": 73,
-      "review_count": 17790
+      "review_count": 17795
     },
     {
       "appid": "976310,1054480,1273971,1449880",
@@ -120,7 +120,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 88833
+      "review_count": 88840
     },
     {
       "appid": "242700",
@@ -156,7 +156,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 81,
-      "review_count": 11969
+      "review_count": 11970
     },
     {
       "appid": "307780,347880,524620",
@@ -168,7 +168,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780,347880,524620/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 40462
+      "review_count": 40466
     },
     {
       "appid": "727850",
@@ -288,7 +288,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3717070/header.jpg",
       "review_label": "Mixed",
       "review_pct": 56,
-      "review_count": 1989
+      "review_count": 1990
     },
     {
       "appid": "1087440",
@@ -375,18 +375,6 @@
       "review_count": 594
     },
     {
-      "appid": "1185330",
-      "name": "Blades of Gory",
-      "discount_pct": 60,
-      "final_price": "$4.10",
-      "original_price": "$10.25",
-      "url": "https://store.steampowered.com/app/1185330/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1185330/header.jpg",
-      "review_label": "Mixed",
-      "review_pct": 55,
-      "review_count": 29
-    },
-    {
       "appid": "594680",
       "name": "Shuyan Saga\u2122",
       "discount_pct": 60,
@@ -397,6 +385,18 @@
       "review_label": "Very Positive",
       "review_pct": 86,
       "review_count": 261
+    },
+    {
+      "appid": "1185330",
+      "name": "Blades of Gory",
+      "discount_pct": 60,
+      "final_price": "$4.10",
+      "original_price": "$10.25",
+      "url": "https://store.steampowered.com/app/1185330/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1185330/header.jpg",
+      "review_label": "Mixed",
+      "review_pct": 55,
+      "review_count": 29
     }
   ]
 }
