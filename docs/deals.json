@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T14:47:38.874182+00:00",
+  "updated_at": "2026-12-06T23:42:00.835851+00:00",
   "min_discount": 60,
   "deals": [
     {
@@ -24,7 +24,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 86,
-      "review_count": 26157
+      "review_count": 26158
     },
     {
       "appid": "627270",
@@ -108,19 +108,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1971870/header.jpg",
       "review_label": "Mostly Positive",
       "review_pct": 73,
-      "review_count": 17795
-    },
-    {
-      "appid": "976310,1054480,1273971,1449880",
-      "name": "Mortal Kombat 11 Ultimate",
-      "discount_pct": 85,
-      "final_price": "$8.99",
-      "original_price": "$59.99",
-      "url": "https://store.steampowered.com/app/976310,1054480,1273971,1449880/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 88,
-      "review_count": 88840
+      "review_count": 17797
     },
     {
       "appid": "242700",
@@ -132,7 +120,19 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/242700/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 82,
-      "review_count": 3941
+      "review_count": 3940
+    },
+    {
+      "appid": "976310,1054480,1273971,1449880",
+      "name": "Mortal Kombat 11 Ultimate",
+      "discount_pct": 85,
+      "final_price": "$8.99",
+      "original_price": "$59.99",
+      "url": "https://store.steampowered.com/app/976310,1054480,1273971,1449880/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 88,
+      "review_count": 88847
     },
     {
       "appid": "2270970",
@@ -156,7 +156,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 81,
-      "review_count": 11970
+      "review_count": 11971
     },
     {
       "appid": "307780,347880,524620",
@@ -168,7 +168,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780,347880,524620/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 40466
+      "review_count": 40469
     },
     {
       "appid": "727850",
@@ -288,19 +288,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3717070/header.jpg",
       "review_label": "Mixed",
       "review_pct": 56,
-      "review_count": 1990
-    },
-    {
-      "appid": "1087440",
-      "name": "Jay and Silent Bob: Mall Brawl",
-      "discount_pct": 67,
-      "final_price": "$4.94",
-      "original_price": "$14.99",
-      "url": "https://store.steampowered.com/app/1087440/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1087440/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 84,
-      "review_count": 58
+      "review_count": 1992
     },
     {
       "appid": "2702100",
@@ -324,7 +312,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1835240/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 92,
-      "review_count": 1880
+      "review_count": 1882
     },
     {
       "appid": "3811350",
@@ -360,7 +348,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/578620/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 94,
-      "review_count": 6392
+      "review_count": 6393
     },
     {
       "appid": "1947070",
