@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T04:53:16.760805+00:00",
+  "updated_at": "2026-12-07T17:43:36.848081+00:00",
   "min_discount": 60,
   "deals": [
     {
@@ -24,7 +24,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 86,
-      "review_count": 26161
+      "review_count": 26163
     },
     {
       "appid": "627270",
@@ -36,7 +36,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/627270/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 85,
-      "review_count": 6996
+      "review_count": 6997
     },
     {
       "appid": "971690",
@@ -120,7 +120,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 88850
+      "review_count": 88856
     },
     {
       "appid": "242700",
@@ -156,7 +156,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 81,
-      "review_count": 11971
+      "review_count": 11973
     },
     {
       "appid": "307780,347880,524620",
@@ -168,7 +168,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780,347880,524620/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 40472
+      "review_count": 40477
     },
     {
       "appid": "727850",
@@ -219,18 +219,6 @@
       "review_count": 266
     },
     {
-      "appid": "834450",
-      "name": "Roarr! The Adventures of Rampage Rex",
-      "discount_pct": 79,
-      "final_price": "$0.62",
-      "original_price": "$2.99",
-      "url": "https://store.steampowered.com/app/834450/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/834450/header.jpg",
-      "review_label": "Mixed",
-      "review_pct": 66,
-      "review_count": 54
-    },
-    {
       "appid": "1230340",
       "name": "The Sperminator: Rescuing Tzar Vlad",
       "discount_pct": 79,
@@ -243,6 +231,18 @@
       "review_count": 34
     },
     {
+      "appid": "834450",
+      "name": "Roarr! The Adventures of Rampage Rex",
+      "discount_pct": 79,
+      "final_price": "$0.62",
+      "original_price": "$2.99",
+      "url": "https://store.steampowered.com/app/834450/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/834450/header.jpg",
+      "review_label": "Mixed",
+      "review_pct": 66,
+      "review_count": 54
+    },
+    {
       "appid": "1282760",
       "name": "Mad Streets",
       "discount_pct": 75,
@@ -253,18 +253,6 @@
       "review_label": "Very Positive",
       "review_pct": 84,
       "review_count": 202
-    },
-    {
-      "appid": "540870",
-      "name": "Crewsaders",
-      "discount_pct": 72,
-      "final_price": "$0.83",
-      "original_price": "$2.99",
-      "url": "https://store.steampowered.com/app/540870/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/540870/header.jpg",
-      "review_label": "Mixed",
-      "review_pct": 68,
-      "review_count": 29
     },
     {
       "appid": "1770190",
@@ -288,7 +276,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3717070/header.jpg",
       "review_label": "Mixed",
       "review_pct": 56,
-      "review_count": 1992
+      "review_count": 1996
     },
     {
       "appid": "2702100",
