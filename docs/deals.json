@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T17:43:36.848081+00:00",
+  "updated_at": "2026-12-08T05:51:01.399007+00:00",
   "min_discount": 60,
   "deals": [
     {
@@ -13,30 +13,6 @@
       "review_label": null,
       "review_pct": null,
       "review_count": 0
-    },
-    {
-      "appid": "976310",
-      "name": "Mortal Kombat\u00a011",
-      "discount_pct": 90,
-      "final_price": "$4.99",
-      "original_price": "$49.99",
-      "url": "https://store.steampowered.com/app/976310/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 86,
-      "review_count": 26163
-    },
-    {
-      "appid": "627270",
-      "name": "Injustice\u2122 2",
-      "discount_pct": 90,
-      "final_price": "$4.99",
-      "original_price": "$49.99",
-      "url": "https://store.steampowered.com/app/627270/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/627270/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 85,
-      "review_count": 6997
     },
     {
       "appid": "971690",
@@ -75,18 +51,6 @@
       "review_count": 20
     },
     {
-      "appid": "1465260",
-      "name": "Cyberpunk SFX",
-      "discount_pct": 88,
-      "final_price": "$1.43",
-      "original_price": "$11.99",
-      "url": "https://store.steampowered.com/app/1465260/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1465260/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 81,
-      "review_count": 208
-    },
-    {
       "appid": "1641600",
       "name": "Made to be Crushed",
       "discount_pct": 88,
@@ -97,42 +61,6 @@
       "review_label": null,
       "review_pct": null,
       "review_count": 0
-    },
-    {
-      "appid": "1971870",
-      "name": "Mortal Kombat 1",
-      "discount_pct": 85,
-      "final_price": "$7.49",
-      "original_price": "$49.99",
-      "url": "https://store.steampowered.com/app/1971870/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1971870/header.jpg",
-      "review_label": "Mostly Positive",
-      "review_pct": 73,
-      "review_count": 17797
-    },
-    {
-      "appid": "976310,1054480,1273971,1449880",
-      "name": "Mortal Kombat 11 Ultimate",
-      "discount_pct": 85,
-      "final_price": "$8.99",
-      "original_price": "$59.99",
-      "url": "https://store.steampowered.com/app/976310,1054480,1273971,1449880/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 88,
-      "review_count": 88856
-    },
-    {
-      "appid": "242700",
-      "name": "Injustice: Gods Among Us Ultimate Edition",
-      "discount_pct": 85,
-      "final_price": "$2.99",
-      "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/242700/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/242700/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 82,
-      "review_count": 3940
     },
     {
       "appid": "2270970",
@@ -147,30 +75,6 @@
       "review_count": 23
     },
     {
-      "appid": "307780",
-      "name": "Mortal Kombat X",
-      "discount_pct": 80,
-      "final_price": "$3.99",
-      "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/307780/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 81,
-      "review_count": 11973
-    },
-    {
-      "appid": "307780,347880,524620",
-      "name": "Mortal Kombat XL",
-      "discount_pct": 80,
-      "final_price": "$5.99",
-      "original_price": "$29.99",
-      "url": "https://store.steampowered.com/app/307780,347880,524620/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780,347880,524620/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 88,
-      "review_count": 40477
-    },
-    {
       "appid": "727850",
       "name": "ELDERBORN",
       "discount_pct": 80,
@@ -181,18 +85,6 @@
       "review_label": "Very Positive",
       "review_pct": 87,
       "review_count": 1476
-    },
-    {
-      "appid": "251470",
-      "name": "TowerFall Ascension",
-      "discount_pct": 80,
-      "final_price": "$2.99",
-      "original_price": "$14.99",
-      "url": "https://store.steampowered.com/app/251470/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/251470/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 94,
-      "review_count": 1782
     },
     {
       "appid": "263620",
@@ -219,18 +111,6 @@
       "review_count": 266
     },
     {
-      "appid": "1230340",
-      "name": "The Sperminator: Rescuing Tzar Vlad",
-      "discount_pct": 79,
-      "final_price": "$0.62",
-      "original_price": "$2.99",
-      "url": "https://store.steampowered.com/app/1230340/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1230340/header.jpg",
-      "review_label": "Mostly Positive",
-      "review_pct": 79,
-      "review_count": 34
-    },
-    {
       "appid": "834450",
       "name": "Roarr! The Adventures of Rampage Rex",
       "discount_pct": 79,
@@ -241,6 +121,18 @@
       "review_label": "Mixed",
       "review_pct": 66,
       "review_count": 54
+    },
+    {
+      "appid": "1230340",
+      "name": "The Sperminator: Rescuing Tzar Vlad",
+      "discount_pct": 79,
+      "final_price": "$0.62",
+      "original_price": "$2.99",
+      "url": "https://store.steampowered.com/app/1230340/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1230340/header.jpg",
+      "review_label": "Mostly Positive",
+      "review_pct": 79,
+      "review_count": 34
     },
     {
       "appid": "1282760",
@@ -255,18 +147,6 @@
       "review_count": 202
     },
     {
-      "appid": "1770190",
-      "name": "Drunken Fist 2: Zombie Hangover",
-      "discount_pct": 70,
-      "final_price": "$2.39",
-      "original_price": "$7.99",
-      "url": "https://store.steampowered.com/app/1770190/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1770190/header.jpg",
-      "review_label": null,
-      "review_pct": null,
-      "review_count": 0
-    },
-    {
       "appid": "3717070",
       "name": "WWE 2K26",
       "discount_pct": 67,
@@ -276,7 +156,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3717070/header.jpg",
       "review_label": "Mixed",
       "review_pct": 56,
-      "review_count": 1996
+      "review_count": 1998
     },
     {
       "appid": "2702100",
@@ -351,28 +231,16 @@
       "review_count": 595
     },
     {
-      "appid": "594680",
-      "name": "Shuyan Saga\u2122",
+      "appid": "457260",
+      "name": "Omen of Sorrow",
       "discount_pct": 60,
-      "final_price": "$5.99",
-      "original_price": "$14.99",
-      "url": "https://store.steampowered.com/app/594680/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/594680/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 86,
-      "review_count": 261
-    },
-    {
-      "appid": "1185330",
-      "name": "Blades of Gory",
-      "discount_pct": 60,
-      "final_price": "$4.10",
-      "original_price": "$10.25",
-      "url": "https://store.steampowered.com/app/1185330/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1185330/header.jpg",
-      "review_label": "Mixed",
-      "review_pct": 55,
-      "review_count": 29
+      "final_price": "$7.99",
+      "original_price": "$19.99",
+      "url": "https://store.steampowered.com/app/457260/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/457260/header.jpg",
+      "review_label": "Mostly Positive",
+      "review_pct": 75,
+      "review_count": 41
     }
   ]
 }
