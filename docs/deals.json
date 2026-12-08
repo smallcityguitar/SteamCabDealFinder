@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T05:51:01.399007+00:00",
+  "updated_at": "2026-12-08T17:19:30.881417+00:00",
   "min_discount": 60,
   "deals": [
     {
@@ -61,6 +61,30 @@
       "review_label": null,
       "review_pct": null,
       "review_count": 0
+    },
+    {
+      "appid": "571260",
+      "name": "THE KING OF FIGHTERS XIV STEAM EDITION",
+      "discount_pct": 85,
+      "final_price": "$13.49",
+      "original_price": "$89.99",
+      "url": "https://store.steampowered.com/app/571260/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/571260/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 82,
+      "review_count": 646
+    },
+    {
+      "appid": "794580",
+      "name": "SNK HEROINES Tag Team Frenzy",
+      "discount_pct": 85,
+      "final_price": "$8.99",
+      "original_price": "$59.99",
+      "url": "https://store.steampowered.com/app/794580/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/794580/header.jpg",
+      "review_label": "Mostly Positive",
+      "review_pct": 72,
+      "review_count": 912
     },
     {
       "appid": "2270970",
@@ -135,6 +159,18 @@
       "review_count": 34
     },
     {
+      "appid": "1498570",
+      "name": "THE KING OF FIGHTERS XV",
+      "discount_pct": 75,
+      "final_price": "$9.99",
+      "original_price": "$39.99",
+      "url": "https://store.steampowered.com/app/1498570/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1498570/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 84,
+      "review_count": 2809
+    },
+    {
       "appid": "1282760",
       "name": "Mad Streets",
       "discount_pct": 75,
@@ -156,7 +192,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3717070/header.jpg",
       "review_label": "Mixed",
       "review_pct": 56,
-      "review_count": 1998
+      "review_count": 1999
     },
     {
       "appid": "2702100",
