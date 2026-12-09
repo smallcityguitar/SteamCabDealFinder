@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:19:30.881417+00:00",
+  "updated_at": "2026-12-09T02:58:41.341307+00:00",
   "min_discount": 60,
   "deals": [
     {
@@ -24,7 +24,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/971690/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 85,
-      "review_count": 563
+      "review_count": 564
     },
     {
       "appid": "263720",
@@ -35,8 +35,8 @@
       "url": "https://store.steampowered.com/app/263720/",
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/263720/header.jpg",
       "review_label": "Mostly Positive",
-      "review_pct": 74,
-      "review_count": 527
+      "review_pct": 73,
+      "review_count": 528
     },
     {
       "appid": "297740",
@@ -63,18 +63,6 @@
       "review_count": 0
     },
     {
-      "appid": "571260",
-      "name": "THE KING OF FIGHTERS XIV STEAM EDITION",
-      "discount_pct": 85,
-      "final_price": "$13.49",
-      "original_price": "$89.99",
-      "url": "https://store.steampowered.com/app/571260/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/571260/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 82,
-      "review_count": 646
-    },
-    {
       "appid": "794580",
       "name": "SNK HEROINES Tag Team Frenzy",
       "discount_pct": 85,
@@ -85,6 +73,18 @@
       "review_label": "Mostly Positive",
       "review_pct": 72,
       "review_count": 912
+    },
+    {
+      "appid": "571260",
+      "name": "THE KING OF FIGHTERS XIV STEAM EDITION",
+      "discount_pct": 85,
+      "final_price": "$13.49",
+      "original_price": "$89.99",
+      "url": "https://store.steampowered.com/app/571260/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/571260/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 82,
+      "review_count": 646
     },
     {
       "appid": "2270970",
@@ -108,7 +108,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/727850/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 87,
-      "review_count": 1476
+      "review_count": 1477
     },
     {
       "appid": "263620",
@@ -168,7 +168,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1498570/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 84,
-      "review_count": 2809
+      "review_count": 2810
     },
     {
       "appid": "1282760",
@@ -192,7 +192,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3717070/header.jpg",
       "review_label": "Mixed",
       "review_pct": 56,
-      "review_count": 1999
+      "review_count": 2000
     },
     {
       "appid": "2702100",
@@ -264,7 +264,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1947070/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 85,
-      "review_count": 595
+      "review_count": 596
     },
     {
       "appid": "457260",
