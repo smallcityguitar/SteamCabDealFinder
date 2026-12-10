@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T19:32:55.337012+00:00",
+  "updated_at": "2026-12-10T11:47:17.967434+00:00",
   "min_discount": 60,
   "deals": [
     {
@@ -15,18 +15,6 @@
       "review_count": 0
     },
     {
-      "appid": "971690",
-      "name": "Cake Bash",
-      "discount_pct": 90,
-      "final_price": "$1.99",
-      "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/971690/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/971690/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 85,
-      "review_count": 565
-    },
-    {
       "appid": "376300",
       "name": "GUILTY GEAR Xrd -SIGN-",
       "discount_pct": 90,
@@ -37,6 +25,18 @@
       "review_label": "Very Positive",
       "review_pct": 92,
       "review_count": 1059
+    },
+    {
+      "appid": "971690",
+      "name": "Cake Bash",
+      "discount_pct": 90,
+      "final_price": "$1.99",
+      "original_price": "$19.99",
+      "url": "https://store.steampowered.com/app/971690/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/971690/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 85,
+      "review_count": 566
     },
     {
       "appid": "263720",
@@ -123,18 +123,6 @@
       "review_count": 4657
     },
     {
-      "appid": "411370",
-      "name": "Melty Blood Actress Again Current Code",
-      "discount_pct": 80,
-      "final_price": "$4.99",
-      "original_price": "$24.99",
-      "url": "https://store.steampowered.com/app/411370/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/411370/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 94,
-      "review_count": 1750
-    },
-    {
       "appid": "801630",
       "name": "UNDER NIGHT IN-BIRTH Exe:Late[cl-r]",
       "discount_pct": 80,
@@ -147,28 +135,28 @@
       "review_count": 2104
     },
     {
-      "appid": "727850",
-      "name": "ELDERBORN",
+      "appid": "411370",
+      "name": "Melty Blood Actress Again Current Code",
       "discount_pct": 80,
-      "final_price": "$2.99",
-      "original_price": "$14.99",
-      "url": "https://store.steampowered.com/app/727850/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/727850/header.jpg",
+      "final_price": "$4.99",
+      "original_price": "$24.99",
+      "url": "https://store.steampowered.com/app/411370/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/411370/header.jpg",
       "review_label": "Very Positive",
-      "review_pct": 87,
-      "review_count": 1477
+      "review_pct": 94,
+      "review_count": 1750
     },
     {
-      "appid": "263620",
-      "name": "Mitsurugi Kamui Hikae",
+      "appid": "452510",
+      "name": "UNDER NIGHT IN-BIRTH Exe:Late",
       "discount_pct": 80,
-      "final_price": "$1.99",
-      "original_price": "$9.99",
-      "url": "https://store.steampowered.com/app/263620/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/263620/header.jpg",
+      "final_price": "$5.99",
+      "original_price": "$29.99",
+      "url": "https://store.steampowered.com/app/452510/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/452510/header.jpg",
       "review_label": "Very Positive",
-      "review_pct": 81,
-      "review_count": 1163
+      "review_pct": 91,
+      "review_count": 757
     },
     {
       "appid": "850980",
@@ -195,16 +183,16 @@
       "review_count": 621
     },
     {
-      "appid": "452510",
-      "name": "UNDER NIGHT IN-BIRTH Exe:Late",
+      "appid": "727850",
+      "name": "ELDERBORN",
       "discount_pct": 80,
-      "final_price": "$5.99",
-      "original_price": "$29.99",
-      "url": "https://store.steampowered.com/app/452510/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/452510/header.jpg",
+      "final_price": "$2.99",
+      "original_price": "$14.99",
+      "url": "https://store.steampowered.com/app/727850/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/727850/header.jpg",
       "review_label": "Very Positive",
-      "review_pct": 91,
-      "review_count": 757
+      "review_pct": 87,
+      "review_count": 1477
     },
     {
       "appid": "267900",
@@ -217,6 +205,18 @@
       "review_label": "Mixed",
       "review_pct": 57,
       "review_count": 337
+    },
+    {
+      "appid": "263620",
+      "name": "Mitsurugi Kamui Hikae",
+      "discount_pct": 80,
+      "final_price": "$1.99",
+      "original_price": "$9.99",
+      "url": "https://store.steampowered.com/app/263620/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/263620/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 81,
+      "review_count": 1163
     },
     {
       "appid": "292480",
@@ -264,7 +264,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1498570/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 84,
-      "review_count": 2810
+      "review_count": 2811
     },
     {
       "appid": "348550",
@@ -276,7 +276,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/348550/header.jpg",
       "review_label": "Overwhelmingly Positive",
       "review_pct": 97,
-      "review_count": 4043
+      "review_count": 4044
     },
     {
       "appid": "1282760",
@@ -300,7 +300,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/586140/header.jpg",
       "review_label": "Overwhelmingly Positive",
       "review_pct": 95,
-      "review_count": 4934
+      "review_count": 4935
     },
     {
       "appid": "3717070",
@@ -312,7 +312,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3717070/header.jpg",
       "review_label": "Mixed",
       "review_pct": 56,
-      "review_count": 2001
+      "review_count": 2002
     },
     {
       "appid": "2702100",
