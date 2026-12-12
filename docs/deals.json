@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T22:33:31.828632+00:00",
+  "updated_at": "2026-12-12T12:41:52.493056+00:00",
   "min_discount": 60,
   "deals": [
     {
@@ -39,18 +39,6 @@
       "review_count": 1059
     },
     {
-      "appid": "991560",
-      "name": "ONE PUNCH MAN: A HERO NOBODY KNOWS",
-      "discount_pct": 90,
-      "final_price": "$5.99",
-      "original_price": "$59.99",
-      "url": "https://store.steampowered.com/app/991560/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/991560/header.jpg",
-      "review_label": "Mixed",
-      "review_pct": 53,
-      "review_count": 1724
-    },
-    {
       "appid": "971690",
       "name": "Cake Bash",
       "discount_pct": 90,
@@ -61,6 +49,18 @@
       "review_label": "Very Positive",
       "review_pct": 85,
       "review_count": 570
+    },
+    {
+      "appid": "991560",
+      "name": "ONE PUNCH MAN: A HERO NOBODY KNOWS",
+      "discount_pct": 90,
+      "final_price": "$5.99",
+      "original_price": "$59.99",
+      "url": "https://store.steampowered.com/app/991560/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/991560/header.jpg",
+      "review_label": "Mixed",
+      "review_pct": 53,
+      "review_count": 1724
     },
     {
       "appid": "658500",
@@ -96,7 +96,19 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/389730/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 91,
-      "review_count": 31420
+      "review_count": 31421
+    },
+    {
+      "appid": "794580",
+      "name": "SNK HEROINES Tag Team Frenzy",
+      "discount_pct": 85,
+      "final_price": "$8.99",
+      "original_price": "$59.99",
+      "url": "https://store.steampowered.com/app/794580/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/794580/header.jpg",
+      "review_label": "Mostly Positive",
+      "review_pct": 72,
+      "review_count": 914
     },
     {
       "appid": "571260",
@@ -109,18 +121,6 @@
       "review_label": "Very Positive",
       "review_pct": 82,
       "review_count": 647
-    },
-    {
-      "appid": "794580",
-      "name": "SNK HEROINES Tag Team Frenzy",
-      "discount_pct": 85,
-      "final_price": "$8.99",
-      "original_price": "$59.99",
-      "url": "https://store.steampowered.com/app/794580/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/794580/header.jpg",
-      "review_label": "Mostly Positive",
-      "review_pct": 72,
-      "review_count": 913
     },
     {
       "appid": "2270970",
@@ -156,7 +156,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1372110/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 89,
-      "review_count": 6104
+      "review_count": 6107
     },
     {
       "appid": "520440",
@@ -216,7 +216,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/452510/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 91,
-      "review_count": 757
+      "review_count": 758
     },
     {
       "appid": "314030",
@@ -231,18 +231,6 @@
       "review_count": 621
     },
     {
-      "appid": "267900",
-      "name": "Guilty Gear Isuka",
-      "discount_pct": 80,
-      "final_price": "$1.99",
-      "original_price": "$9.99",
-      "url": "https://store.steampowered.com/app/267900/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/267900/header.jpg",
-      "review_label": "Mixed",
-      "review_pct": 57,
-      "review_count": 337
-    },
-    {
       "appid": "727850",
       "name": "ELDERBORN",
       "discount_pct": 80,
@@ -253,6 +241,18 @@
       "review_label": "Very Positive",
       "review_pct": 87,
       "review_count": 1477
+    },
+    {
+      "appid": "267900",
+      "name": "Guilty Gear Isuka",
+      "discount_pct": 80,
+      "final_price": "$1.99",
+      "original_price": "$9.99",
+      "url": "https://store.steampowered.com/app/267900/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/267900/header.jpg",
+      "review_label": "Mixed",
+      "review_pct": 57,
+      "review_count": 337
     },
     {
       "appid": "263620",
@@ -312,7 +312,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1689620/header.jpg",
       "review_label": "Mostly Positive",
       "review_pct": 72,
-      "review_count": 2811
+      "review_count": 2813
     },
     {
       "appid": "1020790",
@@ -395,8 +395,8 @@
       "url": "https://store.steampowered.com/app/586140/",
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/586140/header.jpg",
       "review_label": "Very Positive",
-      "review_pct": 93,
-      "review_count": 5031
+      "review_pct": 92,
+      "review_count": 5106
     },
     {
       "appid": "3717070",
@@ -408,7 +408,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3717070/header.jpg",
       "review_label": "Mixed",
       "review_pct": 56,
-      "review_count": 2009
+      "review_count": 2010
     },
     {
       "appid": "1835240",
@@ -435,18 +435,6 @@
       "review_count": 14039
     },
     {
-      "appid": "543870",
-      "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 2",
-      "discount_pct": 60,
-      "final_price": "$7.99",
-      "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/543870/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/543870/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 89,
-      "review_count": 1004
-    },
-    {
       "appid": "234670",
       "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst HD",
       "discount_pct": 60,
@@ -457,6 +445,18 @@
       "review_label": "Very Positive",
       "review_pct": 89,
       "review_count": 3480
+    },
+    {
+      "appid": "543870",
+      "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 2",
+      "discount_pct": 60,
+      "final_price": "$7.99",
+      "original_price": "$19.99",
+      "url": "https://store.steampowered.com/app/543870/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/543870/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 89,
+      "review_count": 1004
     },
     {
       "appid": "495140",
