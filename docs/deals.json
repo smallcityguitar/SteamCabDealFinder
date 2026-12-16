@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T17:17:58.065567+00:00",
+  "updated_at": "2026-12-16T08:13:09.375471+00:00",
   "min_discount": 60,
   "deals": [
     {
@@ -12,7 +12,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1372280/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 92,
-      "review_count": 5343
+      "review_count": 5345
     },
     {
       "appid": "544750",
@@ -24,19 +24,19 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/544750/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 83,
-      "review_count": 5845
+      "review_count": 5846
     },
     {
-      "appid": "971690",
-      "name": "Cake Bash",
+      "appid": "425220",
+      "name": "One Piece Burning Blood",
       "discount_pct": 90,
-      "final_price": "$1.99",
-      "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/971690/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/971690/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 85,
-      "review_count": 578
+      "final_price": "$4.99",
+      "original_price": "$49.99",
+      "url": "https://store.steampowered.com/app/425220/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/425220/header.jpg",
+      "review_label": "Mostly Positive",
+      "review_pct": 79,
+      "review_count": 905
     },
     {
       "appid": "376300",
@@ -51,16 +51,16 @@
       "review_count": 1060
     },
     {
-      "appid": "425220",
-      "name": "One Piece Burning Blood",
+      "appid": "971690",
+      "name": "Cake Bash",
       "discount_pct": 90,
-      "final_price": "$4.99",
-      "original_price": "$49.99",
-      "url": "https://store.steampowered.com/app/425220/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/425220/header.jpg",
-      "review_label": "Mostly Positive",
-      "review_pct": 79,
-      "review_count": 905
+      "final_price": "$1.99",
+      "original_price": "$19.99",
+      "url": "https://store.steampowered.com/app/971690/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/971690/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 85,
+      "review_count": 579
     },
     {
       "appid": "991560",
@@ -108,7 +108,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/389730/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 91,
-      "review_count": 31432
+      "review_count": 31433
     },
     {
       "appid": "571260",
@@ -144,7 +144,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/678950/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 91,
-      "review_count": 26382
+      "review_count": 26383
     },
     {
       "appid": "1372110",
@@ -156,7 +156,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1372110/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 89,
-      "review_count": 6122
+      "review_count": 6124
     },
     {
       "appid": "520440",
@@ -171,18 +171,6 @@
       "review_count": 4661
     },
     {
-      "appid": "801630",
-      "name": "UNDER NIGHT IN-BIRTH Exe:Late[cl-r]",
-      "discount_pct": 80,
-      "final_price": "$4.99",
-      "original_price": "$24.99",
-      "url": "https://store.steampowered.com/app/801630/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/801630/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 94,
-      "review_count": 2106
-    },
-    {
       "appid": "411370",
       "name": "Melty Blood Actress Again Current Code",
       "discount_pct": 80,
@@ -195,16 +183,16 @@
       "review_count": 1754
     },
     {
-      "appid": "314030",
-      "name": "Guilty Gear X2 #Reload",
+      "appid": "801630",
+      "name": "UNDER NIGHT IN-BIRTH Exe:Late[cl-r]",
       "discount_pct": 80,
-      "final_price": "$1.99",
-      "original_price": "$9.99",
-      "url": "https://store.steampowered.com/app/314030/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/314030/header.jpg",
+      "final_price": "$4.99",
+      "original_price": "$24.99",
+      "url": "https://store.steampowered.com/app/801630/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/801630/header.jpg",
       "review_label": "Very Positive",
-      "review_pct": 88,
-      "review_count": 621
+      "review_pct": 94,
+      "review_count": 2106
     },
     {
       "appid": "452510",
@@ -217,6 +205,18 @@
       "review_label": "Very Positive",
       "review_pct": 91,
       "review_count": 759
+    },
+    {
+      "appid": "314030",
+      "name": "Guilty Gear X2 #Reload",
+      "discount_pct": 80,
+      "final_price": "$1.99",
+      "original_price": "$9.99",
+      "url": "https://store.steampowered.com/app/314030/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/314030/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 88,
+      "review_count": 621
     },
     {
       "appid": "850980",
@@ -264,7 +264,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1689620/header.jpg",
       "review_label": "Mostly Positive",
       "review_pct": 72,
-      "review_count": 2821
+      "review_count": 2823
     },
     {
       "appid": "1020790",
@@ -291,18 +291,6 @@
       "review_count": 2814
     },
     {
-      "appid": "1877020",
-      "name": "Jujutsu Kaisen Cursed Clash",
-      "discount_pct": 75,
-      "final_price": "$14.99",
-      "original_price": "$59.99",
-      "url": "https://store.steampowered.com/app/1877020/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1877020/header.jpg",
-      "review_label": "Mixed",
-      "review_pct": 60,
-      "review_count": 2157
-    },
-    {
       "appid": "348550",
       "name": "GUILTY GEAR XX ACCENT CORE PLUS R",
       "discount_pct": 75,
@@ -315,6 +303,18 @@
       "review_count": 4048
     },
     {
+      "appid": "1877020",
+      "name": "Jujutsu Kaisen Cursed Clash",
+      "discount_pct": 75,
+      "final_price": "$14.99",
+      "original_price": "$59.99",
+      "url": "https://store.steampowered.com/app/1877020/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1877020/header.jpg",
+      "review_label": "Mixed",
+      "review_pct": 60,
+      "review_count": 2157
+    },
+    {
       "appid": "748360",
       "name": "MY HERO ONE'S JUSTICE",
       "discount_pct": 75,
@@ -324,7 +324,19 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/748360/header.jpg",
       "review_label": "Mostly Positive",
       "review_pct": 75,
-      "review_count": 1650
+      "review_count": 1649
+    },
+    {
+      "appid": "585190",
+      "name": "A Gummy's Life",
+      "discount_pct": 75,
+      "final_price": "$4.99",
+      "original_price": "$19.99",
+      "url": "https://store.steampowered.com/app/585190/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/585190/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 81,
+      "review_count": 194
     },
     {
       "appid": "1282760",
@@ -347,8 +359,8 @@
       "url": "https://store.steampowered.com/app/586140/",
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/586140/header.jpg",
       "review_label": "Very Positive",
-      "review_pct": 88,
-      "review_count": 5316
+      "review_pct": 87,
+      "review_count": 5357
     },
     {
       "appid": "3717070",
@@ -394,9 +406,9 @@
       "original_price": "$9.99",
       "url": "https://store.steampowered.com/app/3811350/",
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3811350/header.jpg",
-      "review_label": "Mostly Negative",
-      "review_pct": 38,
-      "review_count": 18
+      "review_label": "Mixed",
+      "review_pct": 42,
+      "review_count": 19
     },
     {
       "appid": "1451190",
@@ -408,7 +420,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1451190/header.jpg",
       "review_label": "Mixed",
       "review_pct": 58,
-      "review_count": 14044
+      "review_count": 14046
     },
     {
       "appid": "234670",
@@ -423,18 +435,6 @@
       "review_count": 3480
     },
     {
-      "appid": "495140",
-      "name": "NARUTO: Ultimate Ninja STORM",
-      "discount_pct": 60,
-      "final_price": "$7.99",
-      "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/495140/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/495140/header.jpg",
-      "review_label": "Mostly Positive",
-      "review_pct": 77,
-      "review_count": 2005
-    },
-    {
       "appid": "543870",
       "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 2",
       "discount_pct": 60,
@@ -445,6 +445,18 @@
       "review_label": "Very Positive",
       "review_pct": 89,
       "review_count": 1004
+    },
+    {
+      "appid": "495140",
+      "name": "NARUTO: Ultimate Ninja STORM",
+      "discount_pct": 60,
+      "final_price": "$7.99",
+      "original_price": "$19.99",
+      "url": "https://store.steampowered.com/app/495140/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/495140/header.jpg",
+      "review_label": "Mostly Positive",
+      "review_pct": 77,
+      "review_count": 2006
     },
     {
       "appid": "1447570",
