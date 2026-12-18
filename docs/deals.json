@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T11:42:11.501823+00:00",
+  "updated_at": "2026-12-18T17:00:03.937693+00:00",
   "min_discount": 60,
   "deals": [
     {
@@ -12,7 +12,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1372280/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 92,
-      "review_count": 5359
+      "review_count": 5360
     },
     {
       "appid": "627270",
@@ -24,7 +24,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/627270/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 85,
-      "review_count": 7015
+      "review_count": 7016
     },
     {
       "appid": "976310",
@@ -63,6 +63,18 @@
       "review_count": 11986
     },
     {
+      "appid": "565170",
+      "name": "Blade Strangers",
+      "discount_pct": 90,
+      "final_price": "$1.99",
+      "original_price": "$19.99",
+      "url": "https://store.steampowered.com/app/565170/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/565170/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 81,
+      "review_count": 369
+    },
+    {
       "appid": "425220",
       "name": "One Piece Burning Blood",
       "discount_pct": 90,
@@ -75,16 +87,16 @@
       "review_count": 906
     },
     {
-      "appid": "565170",
-      "name": "Blade Strangers",
+      "appid": "376300",
+      "name": "GUILTY GEAR Xrd -SIGN-",
       "discount_pct": 90,
-      "final_price": "$1.99",
-      "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/565170/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/565170/header.jpg",
+      "final_price": "$2.99",
+      "original_price": "$29.99",
+      "url": "https://store.steampowered.com/app/376300/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/376300/header.jpg",
       "review_label": "Very Positive",
-      "review_pct": 81,
-      "review_count": 369
+      "review_pct": 92,
+      "review_count": 1060
     },
     {
       "appid": "1058450",
@@ -108,7 +120,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/45760/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 90,
-      "review_count": 5317
+      "review_count": 5318
     },
     {
       "appid": "1971870",
@@ -156,7 +168,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 88936
+      "review_count": 88940
     },
     {
       "appid": "571260",
@@ -204,7 +216,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1372110/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 89,
-      "review_count": 6136
+      "review_count": 6138
     },
     {
       "appid": "307780",
@@ -219,18 +231,6 @@
       "review_count": 11989
     },
     {
-      "appid": "307780,347880,524620",
-      "name": "Mortal Kombat XL",
-      "discount_pct": 80,
-      "final_price": "$5.99",
-      "original_price": "$29.99",
-      "url": "https://store.steampowered.com/app/307780,347880,524620/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780,347880,524620/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 88,
-      "review_count": 40539
-    },
-    {
       "appid": "520440",
       "name": "GUILTY GEAR Xrd REV 2",
       "discount_pct": 80,
@@ -241,6 +241,18 @@
       "review_label": "Overwhelmingly Positive",
       "review_pct": 95,
       "review_count": 4662
+    },
+    {
+      "appid": "307780,347880,524620",
+      "name": "Mortal Kombat XL",
+      "discount_pct": 80,
+      "final_price": "$5.99",
+      "original_price": "$29.99",
+      "url": "https://store.steampowered.com/app/307780,347880,524620/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780,347880,524620/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 88,
+      "review_count": 40539
     },
     {
       "appid": "411370",
@@ -267,30 +279,6 @@
       "review_count": 2106
     },
     {
-      "appid": "661990",
-      "name": "Arcana Heart 3 LOVEMAX SIXSTARS!!!!!! XTEND",
-      "discount_pct": 80,
-      "final_price": "$5.99",
-      "original_price": "$29.99",
-      "url": "https://store.steampowered.com/app/661990/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/661990/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 85,
-      "review_count": 344
-    },
-    {
-      "appid": "493840",
-      "name": "Marvel vs. Capcom: Infinite",
-      "discount_pct": 80,
-      "final_price": "$7.99",
-      "original_price": "$39.99",
-      "url": "https://store.steampowered.com/app/493840/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/493840/header.jpg",
-      "review_label": "Mixed",
-      "review_pct": 66,
-      "review_count": 1427
-    },
-    {
       "appid": "2492040",
       "name": "FATAL FURY: City of the Wolves",
       "discount_pct": 75,
@@ -312,7 +300,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1689620/header.jpg",
       "review_label": "Mostly Positive",
       "review_pct": 72,
-      "review_count": 2826
+      "review_count": 2827
     },
     {
       "appid": "1020790",
@@ -360,7 +348,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/586140/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 87,
-      "review_count": 5398
+      "review_count": 5412
     },
     {
       "appid": "1602010",
@@ -408,7 +396,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3717070/header.jpg",
       "review_label": "Mixed",
       "review_pct": 56,
-      "review_count": 2026
+      "review_count": 2027
     },
     {
       "appid": "586200",
@@ -444,7 +432,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/597170/header.jpg",
       "review_label": "Overwhelmingly Positive",
       "review_pct": 96,
-      "review_count": 18217
+      "review_count": 18218
     },
     {
       "appid": "2634890",
@@ -480,7 +468,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/674940/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 94,
-      "review_count": 52722
+      "review_count": 52721
     },
     {
       "appid": "234670",
@@ -493,18 +481,6 @@
       "review_label": "Very Positive",
       "review_pct": 89,
       "review_count": 3481
-    },
-    {
-      "appid": "1329500",
-      "name": "SpiderHeck",
-      "discount_pct": 60,
-      "final_price": "$5.99",
-      "original_price": "$14.99",
-      "url": "https://store.steampowered.com/app/1329500/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1329500/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 94,
-      "review_count": 2868
     }
   ]
 }
