@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T16:09:25.683171+00:00",
+  "updated_at": "2026-12-19T20:39:29.885586+00:00",
   "min_discount": 60,
   "deals": [
     {
@@ -12,7 +12,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1372280/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 92,
-      "review_count": 5370
+      "review_count": 5371
     },
     {
       "appid": "627270",
@@ -24,7 +24,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/627270/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 85,
-      "review_count": 7016
+      "review_count": 7017
     },
     {
       "appid": "976310",
@@ -36,7 +36,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 86,
-      "review_count": 26187
+      "review_count": 26189
     },
     {
       "appid": "544750",
@@ -60,7 +60,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/245170/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 86,
-      "review_count": 11986
+      "review_count": 11987
     },
     {
       "appid": "565170",
@@ -73,6 +73,30 @@
       "review_label": "Very Positive",
       "review_pct": 81,
       "review_count": 370
+    },
+    {
+      "appid": "425220",
+      "name": "One Piece Burning Blood",
+      "discount_pct": 90,
+      "final_price": "$4.99",
+      "original_price": "$49.99",
+      "url": "https://store.steampowered.com/app/425220/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/425220/header.jpg",
+      "review_label": "Mostly Positive",
+      "review_pct": 79,
+      "review_count": 907
+    },
+    {
+      "appid": "376300",
+      "name": "GUILTY GEAR Xrd -SIGN-",
+      "discount_pct": 90,
+      "final_price": "$2.99",
+      "original_price": "$29.99",
+      "url": "https://store.steampowered.com/app/376300/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/376300/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 92,
+      "review_count": 1060
     },
     {
       "appid": "1058450",
@@ -144,7 +168,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 88958
+      "review_count": 88962
     },
     {
       "appid": "571260",
@@ -156,7 +180,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/571260/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 82,
-      "review_count": 647
+      "review_count": 648
     },
     {
       "appid": "222440",
@@ -180,7 +204,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/678950/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 91,
-      "review_count": 26391
+      "review_count": 26392
     },
     {
       "appid": "1372110",
@@ -228,19 +252,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780,347880,524620/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 40548
-    },
-    {
-      "appid": "411370",
-      "name": "Melty Blood Actress Again Current Code",
-      "discount_pct": 80,
-      "final_price": "$4.99",
-      "original_price": "$24.99",
-      "url": "https://store.steampowered.com/app/411370/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/411370/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 94,
-      "review_count": 1757
+      "review_count": 40550
     },
     {
       "appid": "801630",
@@ -255,16 +267,16 @@
       "review_count": 2107
     },
     {
-      "appid": "493840",
-      "name": "Marvel vs. Capcom: Infinite",
+      "appid": "411370",
+      "name": "Melty Blood Actress Again Current Code",
       "discount_pct": 80,
-      "final_price": "$7.99",
-      "original_price": "$39.99",
-      "url": "https://store.steampowered.com/app/493840/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/493840/header.jpg",
-      "review_label": "Mixed",
-      "review_pct": 66,
-      "review_count": 1427
+      "final_price": "$4.99",
+      "original_price": "$24.99",
+      "url": "https://store.steampowered.com/app/411370/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/411370/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 94,
+      "review_count": 1757
     },
     {
       "appid": "2492040",
@@ -315,6 +327,18 @@
       "review_count": 2818
     },
     {
+      "appid": "348550",
+      "name": "GUILTY GEAR XX ACCENT CORE PLUS R",
+      "discount_pct": 75,
+      "final_price": "$3.74",
+      "original_price": "$14.99",
+      "url": "https://store.steampowered.com/app/348550/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/348550/header.jpg",
+      "review_label": "Overwhelmingly Positive",
+      "review_pct": 97,
+      "review_count": 4051
+    },
+    {
       "appid": "586140",
       "name": "BlazBlue Centralfiction",
       "discount_pct": 70,
@@ -324,7 +348,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/586140/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 85,
-      "review_count": 5463
+      "review_count": 5465
     },
     {
       "appid": "1602010",
@@ -336,7 +360,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1602010/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 87,
-      "review_count": 2630
+      "review_count": 2632
     },
     {
       "appid": "357190",
@@ -360,19 +384,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3717070/header.jpg",
       "review_label": "Mixed",
       "review_pct": 56,
-      "review_count": 2028
-    },
-    {
-      "appid": "1685750",
-      "name": "Capcom Fighting Collection",
-      "discount_pct": 67,
-      "final_price": "$9.89",
-      "original_price": "$29.99",
-      "url": "https://store.steampowered.com/app/1685750/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1685750/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 91,
-      "review_count": 837
+      "review_count": 2030
     },
     {
       "appid": "586200",
@@ -385,6 +397,18 @@
       "review_label": "Mixed",
       "review_pct": 69,
       "review_count": 1369
+    },
+    {
+      "appid": "1685750",
+      "name": "Capcom Fighting Collection",
+      "discount_pct": 67,
+      "final_price": "$9.89",
+      "original_price": "$29.99",
+      "url": "https://store.steampowered.com/app/1685750/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1685750/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 91,
+      "review_count": 837
     },
     {
       "appid": "1546400",
@@ -432,7 +456,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1451190/header.jpg",
       "review_label": "Mixed",
       "review_pct": 58,
-      "review_count": 14052
+      "review_count": 14053
     },
     {
       "appid": "674940",
@@ -447,18 +471,6 @@
       "review_count": 52726
     },
     {
-      "appid": "234670",
-      "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst HD",
-      "discount_pct": 60,
-      "final_price": "$7.99",
-      "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/234670/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/234670/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 89,
-      "review_count": 3481
-    },
-    {
       "appid": "1329500",
       "name": "SpiderHeck",
       "discount_pct": 60,
@@ -471,16 +483,28 @@
       "review_count": 2870
     },
     {
-      "appid": "543870",
-      "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 2",
+      "appid": "234670",
+      "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst HD",
       "discount_pct": 60,
       "final_price": "$7.99",
       "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/543870/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/543870/header.jpg",
+      "url": "https://store.steampowered.com/app/234670/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/234670/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 89,
-      "review_count": 1005
+      "review_count": 3481
+    },
+    {
+      "appid": "1659600",
+      "name": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
+      "discount_pct": 60,
+      "final_price": "$15.99",
+      "original_price": "$39.99",
+      "url": "https://store.steampowered.com/app/1659600/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1659600/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 87,
+      "review_count": 811
     }
   ]
 }
