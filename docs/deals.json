@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:22:53.534818+00:00",
+  "updated_at": "2026-12-19T02:52:50.744109+00:00",
   "min_discount": 60,
   "deals": [
     {
@@ -12,7 +12,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1372280/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 92,
-      "review_count": 5361
+      "review_count": 5363
     },
     {
       "appid": "627270",
@@ -36,7 +36,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 86,
-      "review_count": 26188
+      "review_count": 26187
     },
     {
       "appid": "544750",
@@ -48,7 +48,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/544750/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 83,
-      "review_count": 5848
+      "review_count": 5850
     },
     {
       "appid": "245170",
@@ -108,7 +108,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1971870/header.jpg",
       "review_label": "Mostly Positive",
       "review_pct": 73,
-      "review_count": 17842
+      "review_count": 17844
     },
     {
       "appid": "389730",
@@ -120,7 +120,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/389730/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 91,
-      "review_count": 31437
+      "review_count": 31439
     },
     {
       "appid": "242700",
@@ -144,7 +144,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 88953
+      "review_count": 88952
     },
     {
       "appid": "571260",
@@ -180,7 +180,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/678950/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 91,
-      "review_count": 26389
+      "review_count": 26392
     },
     {
       "appid": "1372110",
@@ -192,7 +192,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1372110/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 89,
-      "review_count": 6140
+      "review_count": 6144
     },
     {
       "appid": "307780",
@@ -204,7 +204,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 81,
-      "review_count": 11991
+      "review_count": 11992
     },
     {
       "appid": "520440",
@@ -219,18 +219,6 @@
       "review_count": 4662
     },
     {
-      "appid": "307780,347880,524620",
-      "name": "Mortal Kombat XL",
-      "discount_pct": 80,
-      "final_price": "$5.99",
-      "original_price": "$29.99",
-      "url": "https://store.steampowered.com/app/307780,347880,524620/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780,347880,524620/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 88,
-      "review_count": 40543
-    },
-    {
       "appid": "801630",
       "name": "UNDER NIGHT IN-BIRTH Exe:Late[cl-r]",
       "discount_pct": 80,
@@ -241,6 +229,18 @@
       "review_label": "Very Positive",
       "review_pct": 94,
       "review_count": 2107
+    },
+    {
+      "appid": "307780,347880,524620",
+      "name": "Mortal Kombat XL",
+      "discount_pct": 80,
+      "final_price": "$5.99",
+      "original_price": "$29.99",
+      "url": "https://store.steampowered.com/app/307780,347880,524620/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780,347880,524620/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 88,
+      "review_count": 40545
     },
     {
       "appid": "411370",
@@ -288,7 +288,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1689620/header.jpg",
       "review_label": "Mostly Positive",
       "review_pct": 72,
-      "review_count": 2828
+      "review_count": 2829
     },
     {
       "appid": "1020790",
@@ -336,7 +336,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/586140/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 86,
-      "review_count": 5429
+      "review_count": 5448
     },
     {
       "appid": "1602010",
@@ -420,7 +420,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1546400/header.jpg",
       "review_label": "Overwhelmingly Positive",
       "review_pct": 95,
-      "review_count": 1380
+      "review_count": 1381
     },
     {
       "appid": "597170",
@@ -432,7 +432,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/597170/header.jpg",
       "review_label": "Overwhelmingly Positive",
       "review_pct": 96,
-      "review_count": 18220
+      "review_count": 18221
     },
     {
       "appid": "2634890",
@@ -456,7 +456,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1451190/header.jpg",
       "review_label": "Mixed",
       "review_pct": 58,
-      "review_count": 14055
+      "review_count": 14054
     },
     {
       "appid": "674940",
@@ -481,6 +481,18 @@
       "review_label": "Very Positive",
       "review_pct": 89,
       "review_count": 3481
+    },
+    {
+      "appid": "1329500",
+      "name": "SpiderHeck",
+      "discount_pct": 60,
+      "final_price": "$5.99",
+      "original_price": "$14.99",
+      "url": "https://store.steampowered.com/app/1329500/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1329500/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 94,
+      "review_count": 2869
     }
   ]
 }
