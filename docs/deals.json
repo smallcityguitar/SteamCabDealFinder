@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T23:53:01.312211+00:00",
+  "updated_at": "2026-12-22T04:37:08.422949+00:00",
   "min_discount": 60,
   "deals": [
     {
@@ -12,7 +12,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1372280/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 92,
-      "review_count": 5386
+      "review_count": 5388
     },
     {
       "appid": "627270",
@@ -36,7 +36,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 86,
-      "review_count": 26201
+      "review_count": 26202
     },
     {
       "appid": "544750",
@@ -48,7 +48,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/544750/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 83,
-      "review_count": 5852
+      "review_count": 5853
     },
     {
       "appid": "245170",
@@ -96,7 +96,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1058450/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 87,
-      "review_count": 1673
+      "review_count": 1672
     },
     {
       "appid": "45760",
@@ -120,7 +120,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1971870/header.jpg",
       "review_label": "Mostly Positive",
       "review_pct": 73,
-      "review_count": 17861
+      "review_count": 17863
     },
     {
       "appid": "389730",
@@ -144,7 +144,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/242700/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 82,
-      "review_count": 3948
+      "review_count": 3947
     },
     {
       "appid": "976310,1054480,1273971,1449880",
@@ -156,7 +156,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 88996
+      "review_count": 88999
     },
     {
       "appid": "571260",
@@ -204,7 +204,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1372110/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 89,
-      "review_count": 6168
+      "review_count": 6171
     },
     {
       "appid": "307780",
@@ -216,19 +216,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 81,
-      "review_count": 11999
-    },
-    {
-      "appid": "307780,347880,524620",
-      "name": "Mortal Kombat XL",
-      "discount_pct": 80,
-      "final_price": "$5.99",
-      "original_price": "$29.99",
-      "url": "https://store.steampowered.com/app/307780,347880,524620/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780,347880,524620/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 88,
-      "review_count": 40565
+      "review_count": 12000
     },
     {
       "appid": "520440",
@@ -241,6 +229,18 @@
       "review_label": "Overwhelmingly Positive",
       "review_pct": 95,
       "review_count": 4663
+    },
+    {
+      "appid": "307780,347880,524620",
+      "name": "Mortal Kombat XL",
+      "discount_pct": 80,
+      "final_price": "$5.99",
+      "original_price": "$29.99",
+      "url": "https://store.steampowered.com/app/307780,347880,524620/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780,347880,524620/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 88,
+      "review_count": 40567
     },
     {
       "appid": "493840",
@@ -265,6 +265,18 @@
       "review_label": "Very Positive",
       "review_pct": 94,
       "review_count": 1758
+    },
+    {
+      "appid": "801630",
+      "name": "UNDER NIGHT IN-BIRTH Exe:Late[cl-r]",
+      "discount_pct": 80,
+      "final_price": "$4.99",
+      "original_price": "$24.99",
+      "url": "https://store.steampowered.com/app/801630/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/801630/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 94,
+      "review_count": 2108
     },
     {
       "appid": "2492040",
@@ -312,7 +324,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1498570/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 84,
-      "review_count": 2818
+      "review_count": 2819
     },
     {
       "appid": "348550",
@@ -336,7 +348,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/586140/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 85,
-      "review_count": 5496
+      "review_count": 5497
     },
     {
       "appid": "357190",
@@ -372,7 +384,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3717070/header.jpg",
       "review_label": "Mixed",
       "review_pct": 56,
-      "review_count": 2036
+      "review_count": 2037
     },
     {
       "appid": "586200",
@@ -387,16 +399,16 @@
       "review_count": 1369
     },
     {
-      "appid": "597170",
-      "name": "Clone Drone in the Danger Zone",
-      "discount_pct": 65,
-      "final_price": "$6.99",
-      "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/597170/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/597170/header.jpg",
-      "review_label": "Overwhelmingly Positive",
-      "review_pct": 96,
-      "review_count": 18230
+      "appid": "1685750",
+      "name": "Capcom Fighting Collection",
+      "discount_pct": 67,
+      "final_price": "$9.89",
+      "original_price": "$29.99",
+      "url": "https://store.steampowered.com/app/1685750/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1685750/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 91,
+      "review_count": 837
     },
     {
       "appid": "1546400",
@@ -411,16 +423,16 @@
       "review_count": 1383
     },
     {
-      "appid": "2634890",
-      "name": "MARVEL vs. CAPCOM Fighting Collection: Arcade Classics",
-      "discount_pct": 60,
-      "final_price": "$19.99",
-      "original_price": "$49.99",
-      "url": "https://store.steampowered.com/app/2634890/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/2634890/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 93,
-      "review_count": 1663
+      "appid": "597170",
+      "name": "Clone Drone in the Danger Zone",
+      "discount_pct": 65,
+      "final_price": "$6.99",
+      "original_price": "$19.99",
+      "url": "https://store.steampowered.com/app/597170/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/597170/header.jpg",
+      "review_label": "Overwhelmingly Positive",
+      "review_pct": 96,
+      "review_count": 18231
     },
     {
       "appid": "1451190",
@@ -435,6 +447,18 @@
       "review_count": 14058
     },
     {
+      "appid": "2634890",
+      "name": "MARVEL vs. CAPCOM Fighting Collection: Arcade Classics",
+      "discount_pct": 60,
+      "final_price": "$19.99",
+      "original_price": "$49.99",
+      "url": "https://store.steampowered.com/app/2634890/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/2634890/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 93,
+      "review_count": 1663
+    },
+    {
       "appid": "674940",
       "name": "Stick Fight: The Game",
       "discount_pct": 60,
@@ -444,19 +468,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/674940/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 94,
-      "review_count": 52720
-    },
-    {
-      "appid": "234670",
-      "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst HD",
-      "discount_pct": 60,
-      "final_price": "$7.99",
-      "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/234670/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/234670/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 89,
-      "review_count": 3484
+      "review_count": 52724
     },
     {
       "appid": "1329500",
@@ -471,16 +483,16 @@
       "review_count": 2872
     },
     {
-      "appid": "543870",
-      "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 2",
+      "appid": "234670",
+      "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst HD",
       "discount_pct": 60,
       "final_price": "$7.99",
       "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/543870/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/543870/header.jpg",
+      "url": "https://store.steampowered.com/app/234670/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/234670/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 89,
-      "review_count": 1006
+      "review_count": 3484
     }
   ]
 }
