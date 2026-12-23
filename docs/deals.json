@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T12:48:09.930691+00:00",
+  "updated_at": "2026-12-23T22:22:13.084959+00:00",
   "min_discount": 60,
   "deals": [
     {
@@ -12,7 +12,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1372280/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 92,
-      "review_count": 5395
+      "review_count": 5401
     },
     {
       "appid": "976310",
@@ -24,7 +24,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 86,
-      "review_count": 26203
+      "review_count": 26205
     },
     {
       "appid": "627270",
@@ -60,7 +60,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/245170/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 86,
-      "review_count": 11991
+      "review_count": 11993
     },
     {
       "appid": "565170",
@@ -108,7 +108,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/45760/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 90,
-      "review_count": 5328
+      "review_count": 5331
     },
     {
       "appid": "1971870",
@@ -132,7 +132,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/389730/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 91,
-      "review_count": 31451
+      "review_count": 31453
     },
     {
       "appid": "242700",
@@ -156,7 +156,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 89009
+      "review_count": 89015
     },
     {
       "appid": "571260",
@@ -183,6 +183,18 @@
       "review_count": 1047
     },
     {
+      "appid": "222420",
+      "name": "THE KING OF FIGHTERS '98 ULTIMATE MATCH FINAL EDITION",
+      "discount_pct": 85,
+      "final_price": "$2.24",
+      "original_price": "$14.99",
+      "url": "https://store.steampowered.com/app/222420/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/222420/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 92,
+      "review_count": 713
+    },
+    {
       "appid": "678950",
       "name": "DRAGON BALL FighterZ",
       "discount_pct": 84,
@@ -204,7 +216,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1372110/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 89,
-      "review_count": 6182
+      "review_count": 6186
     },
     {
       "appid": "307780",
@@ -219,18 +231,6 @@
       "review_count": 12006
     },
     {
-      "appid": "520440",
-      "name": "GUILTY GEAR Xrd REV 2",
-      "discount_pct": 80,
-      "final_price": "$5.99",
-      "original_price": "$29.99",
-      "url": "https://store.steampowered.com/app/520440/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/520440/header.jpg",
-      "review_label": "Overwhelmingly Positive",
-      "review_pct": 95,
-      "review_count": 4664
-    },
-    {
       "appid": "307780,347880,524620",
       "name": "Mortal Kombat XL",
       "discount_pct": 80,
@@ -240,31 +240,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780,347880,524620/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 40576
-    },
-    {
-      "appid": "411370",
-      "name": "Melty Blood Actress Again Current Code",
-      "discount_pct": 80,
-      "final_price": "$4.99",
-      "original_price": "$24.99",
-      "url": "https://store.steampowered.com/app/411370/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/411370/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 94,
-      "review_count": 1759
-    },
-    {
-      "appid": "801630",
-      "name": "UNDER NIGHT IN-BIRTH Exe:Late[cl-r]",
-      "discount_pct": 80,
-      "final_price": "$4.99",
-      "original_price": "$24.99",
-      "url": "https://store.steampowered.com/app/801630/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/801630/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 94,
-      "review_count": 2108
+      "review_count": 40577
     },
     {
       "appid": "493840",
@@ -279,6 +255,18 @@
       "review_count": 1427
     },
     {
+      "appid": "661990",
+      "name": "Arcana Heart 3 LOVEMAX SIXSTARS!!!!!! XTEND",
+      "discount_pct": 80,
+      "final_price": "$5.99",
+      "original_price": "$29.99",
+      "url": "https://store.steampowered.com/app/661990/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/661990/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 85,
+      "review_count": 345
+    },
+    {
       "appid": "2492040",
       "name": "FATAL FURY: City of the Wolves",
       "discount_pct": 75,
@@ -288,7 +276,19 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/2492040/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 81,
-      "review_count": 1795
+      "review_count": 1796
+    },
+    {
+      "appid": "1689620",
+      "name": "BLEACH Rebirth of Souls",
+      "discount_pct": 75,
+      "final_price": "$14.99",
+      "original_price": "$59.99",
+      "url": "https://store.steampowered.com/app/1689620/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1689620/header.jpg",
+      "review_label": "Mostly Positive",
+      "review_pct": 72,
+      "review_count": 2840
     },
     {
       "appid": "1020790",
@@ -303,18 +303,6 @@
       "review_count": 1539
     },
     {
-      "appid": "1689620",
-      "name": "BLEACH Rebirth of Souls",
-      "discount_pct": 75,
-      "final_price": "$14.99",
-      "original_price": "$59.99",
-      "url": "https://store.steampowered.com/app/1689620/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1689620/header.jpg",
-      "review_label": "Mostly Positive",
-      "review_pct": 72,
-      "review_count": 2837
-    },
-    {
       "appid": "1498570",
       "name": "THE KING OF FIGHTERS XV",
       "discount_pct": 75,
@@ -327,28 +315,16 @@
       "review_count": 2820
     },
     {
-      "appid": "348550",
-      "name": "GUILTY GEAR XX ACCENT CORE PLUS R",
+      "appid": "1877020",
+      "name": "Jujutsu Kaisen Cursed Clash",
       "discount_pct": 75,
-      "final_price": "$3.74",
-      "original_price": "$14.99",
-      "url": "https://store.steampowered.com/app/348550/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/348550/header.jpg",
-      "review_label": "Overwhelmingly Positive",
-      "review_pct": 97,
-      "review_count": 4049
-    },
-    {
-      "appid": "586140",
-      "name": "BlazBlue Centralfiction",
-      "discount_pct": 70,
-      "final_price": "$11.99",
-      "original_price": "$39.99",
-      "url": "https://store.steampowered.com/app/586140/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/586140/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 84,
-      "review_count": 5551
+      "final_price": "$14.99",
+      "original_price": "$59.99",
+      "url": "https://store.steampowered.com/app/1877020/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1877020/header.jpg",
+      "review_label": "Mixed",
+      "review_pct": 60,
+      "review_count": 2162
     },
     {
       "appid": "357190",
@@ -396,7 +372,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3717070/header.jpg",
       "review_label": "Mixed",
       "review_pct": 56,
-      "review_count": 2046
+      "review_count": 2049
     },
     {
       "appid": "586200",
@@ -411,18 +387,6 @@
       "review_count": 1369
     },
     {
-      "appid": "1685750",
-      "name": "Capcom Fighting Collection",
-      "discount_pct": 67,
-      "final_price": "$9.89",
-      "original_price": "$29.99",
-      "url": "https://store.steampowered.com/app/1685750/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1685750/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 91,
-      "review_count": 837
-    },
-    {
       "appid": "94400",
       "name": "Nidhogg",
       "discount_pct": 67,
@@ -432,7 +396,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/94400/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 91,
-      "review_count": 4165
+      "review_count": 4164
     },
     {
       "appid": "1546400",
@@ -480,7 +444,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1451190/header.jpg",
       "review_label": "Mixed",
       "review_pct": 58,
-      "review_count": 14059
+      "review_count": 14061
     },
     {
       "appid": "674940",
@@ -492,7 +456,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/674940/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 94,
-      "review_count": 52722
+      "review_count": 52723
     },
     {
       "appid": "1329500",
@@ -504,7 +468,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1329500/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 94,
-      "review_count": 2876
+      "review_count": 2877
     },
     {
       "appid": "234670",
@@ -517,6 +481,42 @@
       "review_label": "Very Positive",
       "review_pct": 89,
       "review_count": 3484
+    },
+    {
+      "appid": "1659600",
+      "name": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
+      "discount_pct": 60,
+      "final_price": "$15.99",
+      "original_price": "$39.99",
+      "url": "https://store.steampowered.com/app/1659600/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1659600/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 87,
+      "review_count": 813
+    },
+    {
+      "appid": "543870",
+      "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 2",
+      "discount_pct": 60,
+      "final_price": "$7.99",
+      "original_price": "$19.99",
+      "url": "https://store.steampowered.com/app/543870/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/543870/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 89,
+      "review_count": 1006
+    },
+    {
+      "appid": "495140",
+      "name": "NARUTO: Ultimate Ninja STORM",
+      "discount_pct": 60,
+      "final_price": "$7.99",
+      "original_price": "$19.99",
+      "url": "https://store.steampowered.com/app/495140/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/495140/header.jpg",
+      "review_label": "Mostly Positive",
+      "review_pct": 77,
+      "review_count": 2007
     }
   ]
 }
