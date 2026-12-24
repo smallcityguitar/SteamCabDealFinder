@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T22:22:13.084959+00:00",
+  "updated_at": "2026-12-24T03:53:25.913372+00:00",
   "min_discount": 60,
   "deals": [
     {
@@ -12,7 +12,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1372280/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 92,
-      "review_count": 5401
+      "review_count": 5405
     },
     {
       "appid": "976310",
@@ -24,7 +24,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 86,
-      "review_count": 26205
+      "review_count": 26207
     },
     {
       "appid": "627270",
@@ -36,7 +36,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/627270/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 85,
-      "review_count": 7030
+      "review_count": 7031
     },
     {
       "appid": "544750",
@@ -60,7 +60,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/245170/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 86,
-      "review_count": 11993
+      "review_count": 11994
     },
     {
       "appid": "565170",
@@ -96,7 +96,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1058450/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 87,
-      "review_count": 1671
+      "review_count": 1672
     },
     {
       "appid": "45760",
@@ -120,7 +120,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1971870/header.jpg",
       "review_label": "Mostly Positive",
       "review_pct": 73,
-      "review_count": 17871
+      "review_count": 17873
     },
     {
       "appid": "389730",
@@ -144,7 +144,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/242700/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 82,
-      "review_count": 3948
+      "review_count": 3949
     },
     {
       "appid": "976310,1054480,1273971,1449880",
@@ -156,19 +156,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 89015
-    },
-    {
-      "appid": "571260",
-      "name": "THE KING OF FIGHTERS XIV STEAM EDITION",
-      "discount_pct": 85,
-      "final_price": "$8.99",
-      "original_price": "$59.99",
-      "url": "https://store.steampowered.com/app/571260/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/571260/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 82,
-      "review_count": 648
+      "review_count": 89020
     },
     {
       "appid": "222440",
@@ -181,6 +169,18 @@
       "review_label": "Overwhelmingly Positive",
       "review_pct": 96,
       "review_count": 1047
+    },
+    {
+      "appid": "571260",
+      "name": "THE KING OF FIGHTERS XIV STEAM EDITION",
+      "discount_pct": 85,
+      "final_price": "$8.99",
+      "original_price": "$59.99",
+      "url": "https://store.steampowered.com/app/571260/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/571260/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 82,
+      "review_count": 648
     },
     {
       "appid": "222420",
@@ -204,7 +204,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/678950/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 91,
-      "review_count": 26397
+      "review_count": 26398
     },
     {
       "appid": "1372110",
@@ -240,7 +240,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780,347880,524620/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 40577
+      "review_count": 40578
     },
     {
       "appid": "493840",
@@ -255,18 +255,6 @@
       "review_count": 1427
     },
     {
-      "appid": "661990",
-      "name": "Arcana Heart 3 LOVEMAX SIXSTARS!!!!!! XTEND",
-      "discount_pct": 80,
-      "final_price": "$5.99",
-      "original_price": "$29.99",
-      "url": "https://store.steampowered.com/app/661990/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/661990/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 85,
-      "review_count": 345
-    },
-    {
       "appid": "2492040",
       "name": "FATAL FURY: City of the Wolves",
       "discount_pct": 75,
@@ -276,7 +264,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/2492040/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 81,
-      "review_count": 1796
+      "review_count": 1795
     },
     {
       "appid": "1689620",
@@ -336,7 +324,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/357190/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 92,
-      "review_count": 4279
+      "review_count": 4278
     },
     {
       "appid": "1602010",
@@ -420,7 +408,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/597170/header.jpg",
       "review_label": "Overwhelmingly Positive",
       "review_pct": 96,
-      "review_count": 18230
+      "review_count": 18231
     },
     {
       "appid": "2634890",
@@ -444,7 +432,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1451190/header.jpg",
       "review_label": "Mixed",
       "review_pct": 58,
-      "review_count": 14061
+      "review_count": 14063
     },
     {
       "appid": "674940",
@@ -456,7 +444,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/674940/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 94,
-      "review_count": 52723
+      "review_count": 52722
     },
     {
       "appid": "1329500",
@@ -483,18 +471,6 @@
       "review_count": 3484
     },
     {
-      "appid": "1659600",
-      "name": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
-      "discount_pct": 60,
-      "final_price": "$15.99",
-      "original_price": "$39.99",
-      "url": "https://store.steampowered.com/app/1659600/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1659600/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 87,
-      "review_count": 813
-    },
-    {
       "appid": "543870",
       "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 2",
       "discount_pct": 60,
@@ -505,18 +481,6 @@
       "review_label": "Very Positive",
       "review_pct": 89,
       "review_count": 1006
-    },
-    {
-      "appid": "495140",
-      "name": "NARUTO: Ultimate Ninja STORM",
-      "discount_pct": 60,
-      "final_price": "$7.99",
-      "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/495140/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/495140/header.jpg",
-      "review_label": "Mostly Positive",
-      "review_pct": 77,
-      "review_count": 2007
     }
   ]
 }
