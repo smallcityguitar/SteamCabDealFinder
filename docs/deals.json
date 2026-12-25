@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:45:21.684600+00:00",
+  "updated_at": "2026-12-25T22:15:41.540853+00:00",
   "min_discount": 60,
   "deals": [
     {
@@ -12,7 +12,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1372280/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 92,
-      "review_count": 5411
+      "review_count": 5412
     },
     {
       "appid": "976310",
@@ -24,19 +24,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 86,
-      "review_count": 26214
-    },
-    {
-      "appid": "627270",
-      "name": "Injustice\u2122 2",
-      "discount_pct": 90,
-      "final_price": "$4.99",
-      "original_price": "$49.99",
-      "url": "https://store.steampowered.com/app/627270/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/627270/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 85,
-      "review_count": 7035
+      "review_count": 26217
     },
     {
       "appid": "544750",
@@ -49,6 +37,18 @@
       "review_label": "Very Positive",
       "review_pct": 83,
       "review_count": 5856
+    },
+    {
+      "appid": "627270",
+      "name": "Injustice\u2122 2",
+      "discount_pct": 90,
+      "final_price": "$4.99",
+      "original_price": "$49.99",
+      "url": "https://store.steampowered.com/app/627270/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/627270/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 85,
+      "review_count": 7037
     },
     {
       "appid": "245170",
@@ -72,19 +72,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/565170/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 81,
-      "review_count": 374
-    },
-    {
-      "appid": "425220",
-      "name": "One Piece Burning Blood",
-      "discount_pct": 90,
-      "final_price": "$4.99",
-      "original_price": "$49.99",
-      "url": "https://store.steampowered.com/app/425220/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/425220/header.jpg",
-      "review_label": "Mostly Positive",
-      "review_pct": 79,
-      "review_count": 907
+      "review_count": 375
     },
     {
       "appid": "1058450",
@@ -132,7 +120,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/389730/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 91,
-      "review_count": 31459
+      "review_count": 31461
     },
     {
       "appid": "242700",
@@ -156,7 +144,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 89043
+      "review_count": 89046
     },
     {
       "appid": "571260",
@@ -180,7 +168,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/222440/header.jpg",
       "review_label": "Overwhelmingly Positive",
       "review_pct": 96,
-      "review_count": 1048
+      "review_count": 1049
     },
     {
       "appid": "678950",
@@ -192,7 +180,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/678950/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 91,
-      "review_count": 26403
+      "review_count": 26404
     },
     {
       "appid": "1372110",
@@ -204,7 +192,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1372110/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 89,
-      "review_count": 6192
+      "review_count": 6195
     },
     {
       "appid": "307780",
@@ -216,7 +204,19 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 81,
-      "review_count": 12010
+      "review_count": 12012
+    },
+    {
+      "appid": "307780,347880,524620",
+      "name": "Mortal Kombat XL",
+      "discount_pct": 80,
+      "final_price": "$5.99",
+      "original_price": "$29.99",
+      "url": "https://store.steampowered.com/app/307780,347880,524620/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780,347880,524620/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 88,
+      "review_count": 40591
     },
     {
       "appid": "493840",
@@ -229,18 +229,6 @@
       "review_label": "Mixed",
       "review_pct": 66,
       "review_count": 1427
-    },
-    {
-      "appid": "307780,347880,524620",
-      "name": "Mortal Kombat XL",
-      "discount_pct": 80,
-      "final_price": "$5.99",
-      "original_price": "$29.99",
-      "url": "https://store.steampowered.com/app/307780,347880,524620/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780,347880,524620/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 88,
-      "review_count": 40587
     },
     {
       "appid": "2492040",
@@ -264,7 +252,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1689620/header.jpg",
       "review_label": "Mostly Positive",
       "review_pct": 72,
-      "review_count": 2841
+      "review_count": 2843
     },
     {
       "appid": "1020790",
@@ -300,7 +288,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1877020/header.jpg",
       "review_label": "Mixed",
       "review_pct": 60,
-      "review_count": 2162
+      "review_count": 2163
     },
     {
       "appid": "1602010",
@@ -312,7 +300,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1602010/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 87,
-      "review_count": 2638
+      "review_count": 2639
     },
     {
       "appid": "357190",
@@ -324,7 +312,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/357190/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 92,
-      "review_count": 4279
+      "review_count": 4280
     },
     {
       "appid": "502800",
@@ -408,7 +396,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/2634890/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 93,
-      "review_count": 1663
+      "review_count": 1665
     },
     {
       "appid": "1451190",
@@ -420,7 +408,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1451190/header.jpg",
       "review_label": "Mixed",
       "review_pct": 58,
-      "review_count": 14068
+      "review_count": 14069
     },
     {
       "appid": "674940",
@@ -432,7 +420,19 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/674940/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 94,
-      "review_count": 52718
+      "review_count": 52719
+    },
+    {
+      "appid": "1659600",
+      "name": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
+      "discount_pct": 60,
+      "final_price": "$15.99",
+      "original_price": "$39.99",
+      "url": "https://store.steampowered.com/app/1659600/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1659600/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 87,
+      "review_count": 816
     },
     {
       "appid": "1329500",
@@ -459,18 +459,6 @@
       "review_count": 3484
     },
     {
-      "appid": "1659600",
-      "name": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
-      "discount_pct": 60,
-      "final_price": "$15.99",
-      "original_price": "$39.99",
-      "url": "https://store.steampowered.com/app/1659600/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1659600/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 87,
-      "review_count": 815
-    },
-    {
       "appid": "543870",
       "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 2",
       "discount_pct": 60,
@@ -480,7 +468,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/543870/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 89,
-      "review_count": 1006
+      "review_count": 1007
     },
     {
       "appid": "495140",
