@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T22:15:41.540853+00:00",
+  "updated_at": "2026-12-26T03:36:27.820119+00:00",
   "min_discount": 60,
   "deals": [
     {
@@ -24,19 +24,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 86,
-      "review_count": 26217
-    },
-    {
-      "appid": "544750",
-      "name": "SOULCALIBUR VI",
-      "discount_pct": 90,
-      "final_price": "$5.99",
-      "original_price": "$59.99",
-      "url": "https://store.steampowered.com/app/544750/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/544750/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 83,
-      "review_count": 5856
+      "review_count": 26218
     },
     {
       "appid": "627270",
@@ -51,6 +39,18 @@
       "review_count": 7037
     },
     {
+      "appid": "544750",
+      "name": "SOULCALIBUR VI",
+      "discount_pct": 90,
+      "final_price": "$5.99",
+      "original_price": "$59.99",
+      "url": "https://store.steampowered.com/app/544750/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/544750/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 83,
+      "review_count": 5858
+    },
+    {
       "appid": "245170",
       "name": "Skullgirls 2nd Encore",
       "discount_pct": 90,
@@ -60,7 +60,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/245170/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 86,
-      "review_count": 11995
+      "review_count": 11996
     },
     {
       "appid": "565170",
@@ -108,7 +108,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1971870/header.jpg",
       "review_label": "Mostly Positive",
       "review_pct": 73,
-      "review_count": 17879
+      "review_count": 17881
     },
     {
       "appid": "389730",
@@ -120,7 +120,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/389730/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 91,
-      "review_count": 31461
+      "review_count": 31463
     },
     {
       "appid": "242700",
@@ -132,7 +132,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/242700/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 82,
-      "review_count": 3949
+      "review_count": 3951
     },
     {
       "appid": "976310,1054480,1273971,1449880",
@@ -144,7 +144,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 89046
+      "review_count": 89051
     },
     {
       "appid": "571260",
@@ -192,7 +192,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1372110/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 89,
-      "review_count": 6195
+      "review_count": 6197
     },
     {
       "appid": "307780",
@@ -216,7 +216,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780,347880,524620/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 40591
+      "review_count": 40592
     },
     {
       "appid": "493840",
@@ -252,7 +252,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1689620/header.jpg",
       "review_label": "Mostly Positive",
       "review_pct": 72,
-      "review_count": 2843
+      "review_count": 2844
     },
     {
       "appid": "1020790",
@@ -264,7 +264,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1020790/header.jpg",
       "review_label": "Mixed",
       "review_pct": 57,
-      "review_count": 1542
+      "review_count": 1543
     },
     {
       "appid": "1498570",
@@ -312,7 +312,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/357190/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 92,
-      "review_count": 4280
+      "review_count": 4281
     },
     {
       "appid": "502800",
@@ -363,6 +363,18 @@
       "review_count": 4164
     },
     {
+      "appid": "1685750",
+      "name": "Capcom Fighting Collection",
+      "discount_pct": 67,
+      "final_price": "$9.89",
+      "original_price": "$29.99",
+      "url": "https://store.steampowered.com/app/1685750/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1685750/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 91,
+      "review_count": 838
+    },
+    {
       "appid": "1546400",
       "name": "GigaBash",
       "discount_pct": 65,
@@ -384,7 +396,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/597170/header.jpg",
       "review_label": "Overwhelmingly Positive",
       "review_pct": 96,
-      "review_count": 18236
+      "review_count": 18237
     },
     {
       "appid": "2634890",
@@ -408,7 +420,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1451190/header.jpg",
       "review_label": "Mixed",
       "review_pct": 58,
-      "review_count": 14069
+      "review_count": 14071
     },
     {
       "appid": "674940",
@@ -420,19 +432,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/674940/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 94,
-      "review_count": 52719
-    },
-    {
-      "appid": "1659600",
-      "name": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
-      "discount_pct": 60,
-      "final_price": "$15.99",
-      "original_price": "$39.99",
-      "url": "https://store.steampowered.com/app/1659600/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1659600/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 87,
-      "review_count": 816
+      "review_count": 52721
     },
     {
       "appid": "1329500",
@@ -459,28 +459,16 @@
       "review_count": 3484
     },
     {
-      "appid": "543870",
-      "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 2",
+      "appid": "1659600",
+      "name": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
       "discount_pct": 60,
-      "final_price": "$7.99",
-      "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/543870/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/543870/header.jpg",
+      "final_price": "$15.99",
+      "original_price": "$39.99",
+      "url": "https://store.steampowered.com/app/1659600/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1659600/header.jpg",
       "review_label": "Very Positive",
-      "review_pct": 89,
-      "review_count": 1007
-    },
-    {
-      "appid": "495140",
-      "name": "NARUTO: Ultimate Ninja STORM",
-      "discount_pct": 60,
-      "final_price": "$7.99",
-      "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/495140/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/495140/header.jpg",
-      "review_label": "Mostly Positive",
-      "review_pct": 77,
-      "review_count": 2009
+      "review_pct": 87,
+      "review_count": 816
     }
   ]
 }
