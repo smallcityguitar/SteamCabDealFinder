@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T21:09:40.264350+00:00",
+  "updated_at": "2026-12-27T03:04:32.961702+00:00",
   "min_discount": 60,
   "deals": [
     {
@@ -12,7 +12,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1372280/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 92,
-      "review_count": 5422
+      "review_count": 5424
     },
     {
       "appid": "976310",
@@ -24,7 +24,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 86,
-      "review_count": 26222
+      "review_count": 26223
     },
     {
       "appid": "627270",
@@ -36,7 +36,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/627270/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 85,
-      "review_count": 7043
+      "review_count": 7044
     },
     {
       "appid": "544750",
@@ -48,7 +48,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/544750/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 83,
-      "review_count": 5857
+      "review_count": 5858
     },
     {
       "appid": "245170",
@@ -60,19 +60,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/245170/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 86,
-      "review_count": 11996
-    },
-    {
-      "appid": "425220",
-      "name": "One Piece Burning Blood",
-      "discount_pct": 90,
-      "final_price": "$4.99",
-      "original_price": "$49.99",
-      "url": "https://store.steampowered.com/app/425220/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/425220/header.jpg",
-      "review_label": "Mostly Positive",
-      "review_pct": 79,
-      "review_count": 908
+      "review_count": 11998
     },
     {
       "appid": "565170",
@@ -85,6 +73,18 @@
       "review_label": "Very Positive",
       "review_pct": 81,
       "review_count": 375
+    },
+    {
+      "appid": "425220",
+      "name": "One Piece Burning Blood",
+      "discount_pct": 90,
+      "final_price": "$4.99",
+      "original_price": "$49.99",
+      "url": "https://store.steampowered.com/app/425220/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/425220/header.jpg",
+      "review_label": "Mostly Positive",
+      "review_pct": 79,
+      "review_count": 909
     },
     {
       "appid": "1058450",
@@ -108,7 +108,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/45760/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 90,
-      "review_count": 5330
+      "review_count": 5331
     },
     {
       "appid": "1971870",
@@ -132,7 +132,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/389730/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 91,
-      "review_count": 31465
+      "review_count": 31464
     },
     {
       "appid": "242700",
@@ -156,19 +156,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 89063
-    },
-    {
-      "appid": "571260",
-      "name": "THE KING OF FIGHTERS XIV STEAM EDITION",
-      "discount_pct": 85,
-      "final_price": "$8.99",
-      "original_price": "$59.99",
-      "url": "https://store.steampowered.com/app/571260/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/571260/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 82,
-      "review_count": 648
+      "review_count": 89068
     },
     {
       "appid": "222440",
@@ -183,16 +171,16 @@
       "review_count": 1049
     },
     {
-      "appid": "222420",
-      "name": "THE KING OF FIGHTERS '98 ULTIMATE MATCH FINAL EDITION",
+      "appid": "571260",
+      "name": "THE KING OF FIGHTERS XIV STEAM EDITION",
       "discount_pct": 85,
-      "final_price": "$2.24",
-      "original_price": "$14.99",
-      "url": "https://store.steampowered.com/app/222420/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/222420/header.jpg",
+      "final_price": "$8.99",
+      "original_price": "$59.99",
+      "url": "https://store.steampowered.com/app/571260/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/571260/header.jpg",
       "review_label": "Very Positive",
-      "review_pct": 92,
-      "review_count": 713
+      "review_pct": 82,
+      "review_count": 648
     },
     {
       "appid": "678950",
@@ -204,7 +192,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/678950/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 91,
-      "review_count": 26406
+      "review_count": 26407
     },
     {
       "appid": "1372110",
@@ -228,7 +216,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 81,
-      "review_count": 12013
+      "review_count": 12014
     },
     {
       "appid": "307780,347880,524620",
@@ -240,7 +228,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780,347880,524620/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 40600
+      "review_count": 40606
     },
     {
       "appid": "493840",
@@ -255,6 +243,18 @@
       "review_count": 1427
     },
     {
+      "appid": "661990",
+      "name": "Arcana Heart 3 LOVEMAX SIXSTARS!!!!!! XTEND",
+      "discount_pct": 80,
+      "final_price": "$5.99",
+      "original_price": "$29.99",
+      "url": "https://store.steampowered.com/app/661990/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/661990/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 85,
+      "review_count": 346
+    },
+    {
       "appid": "2492040",
       "name": "FATAL FURY: City of the Wolves",
       "discount_pct": 75,
@@ -264,7 +264,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/2492040/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 81,
-      "review_count": 1799
+      "review_count": 1800
     },
     {
       "appid": "1689620",
@@ -288,7 +288,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1020790/header.jpg",
       "review_label": "Mixed",
       "review_pct": 57,
-      "review_count": 1543
+      "review_count": 1544
     },
     {
       "appid": "1498570",
@@ -300,7 +300,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1498570/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 84,
-      "review_count": 2820
+      "review_count": 2822
     },
     {
       "appid": "1877020",
@@ -336,7 +336,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1602010/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 87,
-      "review_count": 2640
+      "review_count": 2641
     },
     {
       "appid": "502800",
@@ -360,19 +360,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3717070/header.jpg",
       "review_label": "Mixed",
       "review_pct": 56,
-      "review_count": 2051
-    },
-    {
-      "appid": "586200",
-      "name": "Street Fighter 30th Anniversary Collection",
-      "discount_pct": 67,
-      "final_price": "$9.89",
-      "original_price": "$29.99",
-      "url": "https://store.steampowered.com/app/586200/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/586200/header.jpg",
-      "review_label": "Mixed",
-      "review_pct": 69,
-      "review_count": 1371
+      "review_count": 2052
     },
     {
       "appid": "94400",
@@ -387,16 +375,16 @@
       "review_count": 4164
     },
     {
-      "appid": "1685750",
-      "name": "Capcom Fighting Collection",
+      "appid": "586200",
+      "name": "Street Fighter 30th Anniversary Collection",
       "discount_pct": 67,
       "final_price": "$9.89",
       "original_price": "$29.99",
-      "url": "https://store.steampowered.com/app/1685750/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1685750/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 91,
-      "review_count": 838
+      "url": "https://store.steampowered.com/app/586200/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/586200/header.jpg",
+      "review_label": "Mixed",
+      "review_pct": 69,
+      "review_count": 1371
     },
     {
       "appid": "1546400",
@@ -420,7 +408,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/597170/header.jpg",
       "review_label": "Overwhelmingly Positive",
       "review_pct": 96,
-      "review_count": 18242
+      "review_count": 18245
     },
     {
       "appid": "2634890",
@@ -481,6 +469,30 @@
       "review_label": "Very Positive",
       "review_pct": 89,
       "review_count": 3484
+    },
+    {
+      "appid": "495140",
+      "name": "NARUTO: Ultimate Ninja STORM",
+      "discount_pct": 60,
+      "final_price": "$7.99",
+      "original_price": "$19.99",
+      "url": "https://store.steampowered.com/app/495140/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/495140/header.jpg",
+      "review_label": "Mostly Positive",
+      "review_pct": 77,
+      "review_count": 2010
+    },
+    {
+      "appid": "543870",
+      "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 2",
+      "discount_pct": 60,
+      "final_price": "$7.99",
+      "original_price": "$19.99",
+      "url": "https://store.steampowered.com/app/543870/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/543870/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 89,
+      "review_count": 1008
     }
   ]
 }
