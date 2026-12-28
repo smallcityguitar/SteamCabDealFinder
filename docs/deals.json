@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T03:39:00.112079+00:00",
+  "updated_at": "2026-12-28T14:58:25.821038+00:00",
   "min_discount": 60,
   "deals": [
     {
@@ -12,7 +12,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1372280/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 92,
-      "review_count": 5434
+      "review_count": 5440
     },
     {
       "appid": "976310",
@@ -24,19 +24,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 86,
-      "review_count": 26227
-    },
-    {
-      "appid": "627270",
-      "name": "Injustice\u2122 2",
-      "discount_pct": 90,
-      "final_price": "$4.99",
-      "original_price": "$49.99",
-      "url": "https://store.steampowered.com/app/627270/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/627270/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 85,
-      "review_count": 7045
+      "review_count": 26230
     },
     {
       "appid": "544750",
@@ -51,6 +39,18 @@
       "review_count": 5859
     },
     {
+      "appid": "627270",
+      "name": "Injustice\u2122 2",
+      "discount_pct": 90,
+      "final_price": "$4.99",
+      "original_price": "$49.99",
+      "url": "https://store.steampowered.com/app/627270/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/627270/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 85,
+      "review_count": 7049
+    },
+    {
       "appid": "245170",
       "name": "Skullgirls 2nd Encore",
       "discount_pct": 90,
@@ -63,18 +63,6 @@
       "review_count": 11998
     },
     {
-      "appid": "565170",
-      "name": "Blade Strangers",
-      "discount_pct": 90,
-      "final_price": "$1.99",
-      "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/565170/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/565170/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 81,
-      "review_count": 374
-    },
-    {
       "appid": "425220",
       "name": "One Piece Burning Blood",
       "discount_pct": 90,
@@ -85,6 +73,18 @@
       "review_label": "Mostly Positive",
       "review_pct": 79,
       "review_count": 909
+    },
+    {
+      "appid": "565170",
+      "name": "Blade Strangers",
+      "discount_pct": 90,
+      "final_price": "$1.99",
+      "original_price": "$19.99",
+      "url": "https://store.steampowered.com/app/565170/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/565170/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 81,
+      "review_count": 374
     },
     {
       "appid": "1058450",
@@ -108,7 +108,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/45760/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 90,
-      "review_count": 5332
+      "review_count": 5334
     },
     {
       "appid": "1971870",
@@ -132,7 +132,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/389730/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 91,
-      "review_count": 31471
+      "review_count": 31474
     },
     {
       "appid": "242700",
@@ -156,7 +156,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 89090
+      "review_count": 89091
     },
     {
       "appid": "571260",
@@ -204,7 +204,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/678950/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 91,
-      "review_count": 26410
+      "review_count": 26409
     },
     {
       "appid": "1372110",
@@ -216,7 +216,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1372110/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 89,
-      "review_count": 6210
+      "review_count": 6212
     },
     {
       "appid": "307780",
@@ -228,7 +228,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 81,
-      "review_count": 12014
+      "review_count": 12016
     },
     {
       "appid": "307780,347880,524620",
@@ -240,7 +240,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780,347880,524620/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 40610
+      "review_count": 40616
     },
     {
       "appid": "493840",
@@ -252,7 +252,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/493840/header.jpg",
       "review_label": "Mixed",
       "review_pct": 66,
-      "review_count": 1427
+      "review_count": 1426
     },
     {
       "appid": "661990",
@@ -264,7 +264,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/661990/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 85,
-      "review_count": 345
+      "review_count": 346
     },
     {
       "appid": "2492040",
@@ -276,19 +276,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/2492040/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 81,
-      "review_count": 1801
-    },
-    {
-      "appid": "1689620",
-      "name": "BLEACH Rebirth of Souls",
-      "discount_pct": 75,
-      "final_price": "$14.99",
-      "original_price": "$59.99",
-      "url": "https://store.steampowered.com/app/1689620/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1689620/header.jpg",
-      "review_label": "Mostly Positive",
-      "review_pct": 72,
-      "review_count": 2847
+      "review_count": 1802
     },
     {
       "appid": "1020790",
@@ -303,6 +291,18 @@
       "review_count": 1549
     },
     {
+      "appid": "1689620",
+      "name": "BLEACH Rebirth of Souls",
+      "discount_pct": 75,
+      "final_price": "$14.99",
+      "original_price": "$59.99",
+      "url": "https://store.steampowered.com/app/1689620/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1689620/header.jpg",
+      "review_label": "Mostly Positive",
+      "review_pct": 72,
+      "review_count": 2847
+    },
+    {
       "appid": "1498570",
       "name": "THE KING OF FIGHTERS XV",
       "discount_pct": 75,
@@ -312,7 +312,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1498570/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 84,
-      "review_count": 2824
+      "review_count": 2825
     },
     {
       "appid": "1877020",
@@ -324,7 +324,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1877020/header.jpg",
       "review_label": "Mixed",
       "review_pct": 60,
-      "review_count": 2164
+      "review_count": 2165
     },
     {
       "appid": "357190",
@@ -351,6 +351,18 @@
       "review_count": 2642
     },
     {
+      "appid": "502800",
+      "name": "SENRAN KAGURA ESTIVAL VERSUS",
+      "discount_pct": 70,
+      "final_price": "$8.99",
+      "original_price": "$29.99",
+      "url": "https://store.steampowered.com/app/502800/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/502800/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 94,
+      "review_count": 1492
+    },
+    {
       "appid": "3717070",
       "name": "WWE 2K26",
       "discount_pct": 67,
@@ -360,19 +372,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3717070/header.jpg",
       "review_label": "Mixed",
       "review_pct": 56,
-      "review_count": 2059
-    },
-    {
-      "appid": "94400",
-      "name": "Nidhogg",
-      "discount_pct": 67,
-      "final_price": "$4.91",
-      "original_price": "$14.98",
-      "url": "https://store.steampowered.com/app/94400/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/94400/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 91,
-      "review_count": 4165
+      "review_count": 2061
     },
     {
       "appid": "586200",
@@ -387,6 +387,18 @@
       "review_count": 1371
     },
     {
+      "appid": "94400",
+      "name": "Nidhogg",
+      "discount_pct": 67,
+      "final_price": "$4.91",
+      "original_price": "$14.98",
+      "url": "https://store.steampowered.com/app/94400/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/94400/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 91,
+      "review_count": 4165
+    },
+    {
       "appid": "1685750",
       "name": "Capcom Fighting Collection",
       "discount_pct": 67,
@@ -397,18 +409,6 @@
       "review_label": "Very Positive",
       "review_pct": 91,
       "review_count": 837
-    },
-    {
-      "appid": "1546400",
-      "name": "GigaBash",
-      "discount_pct": 65,
-      "final_price": "$8.74",
-      "original_price": "$24.99",
-      "url": "https://store.steampowered.com/app/1546400/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1546400/header.jpg",
-      "review_label": "Overwhelmingly Positive",
-      "review_pct": 95,
-      "review_count": 1385
     },
     {
       "appid": "597170",
@@ -423,6 +423,18 @@
       "review_count": 18248
     },
     {
+      "appid": "1546400",
+      "name": "GigaBash",
+      "discount_pct": 65,
+      "final_price": "$8.74",
+      "original_price": "$24.99",
+      "url": "https://store.steampowered.com/app/1546400/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1546400/header.jpg",
+      "review_label": "Overwhelmingly Positive",
+      "review_pct": 95,
+      "review_count": 1385
+    },
+    {
       "appid": "1451190",
       "name": "Undisputed",
       "discount_pct": 60,
@@ -432,7 +444,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1451190/header.jpg",
       "review_label": "Mixed",
       "review_pct": 58,
-      "review_count": 14076
+      "review_count": 14078
     },
     {
       "appid": "2634890",
@@ -456,7 +468,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/674940/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 94,
-      "review_count": 52720
+      "review_count": 52718
     },
     {
       "appid": "1329500",
