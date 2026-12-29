@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T01:20:04.864674+00:00",
+  "updated_at": "2026-12-29T14:06:42.755939+00:00",
   "min_discount": 60,
   "deals": [
     {
@@ -12,19 +12,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1372280/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 92,
-      "review_count": 5444
-    },
-    {
-      "appid": "627270",
-      "name": "Injustice\u2122 2",
-      "discount_pct": 90,
-      "final_price": "$4.99",
-      "original_price": "$49.99",
-      "url": "https://store.steampowered.com/app/627270/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/627270/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 85,
-      "review_count": 7052
+      "review_count": 5451
     },
     {
       "appid": "976310",
@@ -39,6 +27,18 @@
       "review_count": 26233
     },
     {
+      "appid": "627270",
+      "name": "Injustice\u2122 2",
+      "discount_pct": 90,
+      "final_price": "$4.99",
+      "original_price": "$49.99",
+      "url": "https://store.steampowered.com/app/627270/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/627270/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 85,
+      "review_count": 7053
+    },
+    {
       "appid": "544750",
       "name": "SOULCALIBUR VI",
       "discount_pct": 90,
@@ -48,7 +48,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/544750/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 83,
-      "review_count": 5860
+      "review_count": 5859
     },
     {
       "appid": "245170",
@@ -63,6 +63,18 @@
       "review_count": 11997
     },
     {
+      "appid": "425220",
+      "name": "One Piece Burning Blood",
+      "discount_pct": 90,
+      "final_price": "$4.99",
+      "original_price": "$49.99",
+      "url": "https://store.steampowered.com/app/425220/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/425220/header.jpg",
+      "review_label": "Mostly Positive",
+      "review_pct": 79,
+      "review_count": 910
+    },
+    {
       "appid": "565170",
       "name": "Blade Strangers",
       "discount_pct": 90,
@@ -75,18 +87,6 @@
       "review_count": 374
     },
     {
-      "appid": "425220",
-      "name": "One Piece Burning Blood",
-      "discount_pct": 90,
-      "final_price": "$4.99",
-      "original_price": "$49.99",
-      "url": "https://store.steampowered.com/app/425220/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/425220/header.jpg",
-      "review_label": "Mostly Positive",
-      "review_pct": 79,
-      "review_count": 909
-    },
-    {
       "appid": "1058450",
       "name": "MY HERO ONE'S JUSTICE 2",
       "discount_pct": 88,
@@ -96,7 +96,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1058450/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 87,
-      "review_count": 1674
+      "review_count": 1673
     },
     {
       "appid": "45760",
@@ -108,7 +108,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/45760/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 90,
-      "review_count": 5333
+      "review_count": 5334
     },
     {
       "appid": "1971870",
@@ -120,7 +120,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1971870/header.jpg",
       "review_label": "Mostly Positive",
       "review_pct": 73,
-      "review_count": 17898
+      "review_count": 17901
     },
     {
       "appid": "389730",
@@ -132,7 +132,19 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/389730/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 91,
-      "review_count": 31477
+      "review_count": 31479
+    },
+    {
+      "appid": "976310,1054480,1273971,1449880",
+      "name": "Mortal Kombat 11 Ultimate",
+      "discount_pct": 85,
+      "final_price": "$8.99",
+      "original_price": "$59.99",
+      "url": "https://store.steampowered.com/app/976310,1054480,1273971,1449880/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 88,
+      "review_count": 89106
     },
     {
       "appid": "242700",
@@ -145,18 +157,6 @@
       "review_label": "Very Positive",
       "review_pct": 82,
       "review_count": 3955
-    },
-    {
-      "appid": "976310,1054480,1273971,1449880",
-      "name": "Mortal Kombat 11 Ultimate",
-      "discount_pct": 85,
-      "final_price": "$8.99",
-      "original_price": "$59.99",
-      "url": "https://store.steampowered.com/app/976310,1054480,1273971,1449880/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 88,
-      "review_count": 89100
     },
     {
       "appid": "571260",
@@ -183,18 +183,6 @@
       "review_count": 1049
     },
     {
-      "appid": "222420",
-      "name": "THE KING OF FIGHTERS '98 ULTIMATE MATCH FINAL EDITION",
-      "discount_pct": 85,
-      "final_price": "$2.24",
-      "original_price": "$14.99",
-      "url": "https://store.steampowered.com/app/222420/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/222420/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 92,
-      "review_count": 714
-    },
-    {
       "appid": "678950",
       "name": "DRAGON BALL FighterZ",
       "discount_pct": 84,
@@ -204,7 +192,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/678950/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 91,
-      "review_count": 26407
+      "review_count": 26408
     },
     {
       "appid": "1372110",
@@ -216,7 +204,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1372110/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 89,
-      "review_count": 6217
+      "review_count": 6222
     },
     {
       "appid": "307780",
@@ -240,7 +228,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780,347880,524620/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 40626
+      "review_count": 40628
     },
     {
       "appid": "493840",
@@ -276,19 +264,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/2492040/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 81,
-      "review_count": 1802
-    },
-    {
-      "appid": "1020790",
-      "name": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS",
-      "discount_pct": 75,
-      "final_price": "$14.99",
-      "original_price": "$59.99",
-      "url": "https://store.steampowered.com/app/1020790/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1020790/header.jpg",
-      "review_label": "Mixed",
-      "review_pct": 57,
-      "review_count": 1550
+      "review_count": 1804
     },
     {
       "appid": "1689620",
@@ -301,6 +277,18 @@
       "review_label": "Mostly Positive",
       "review_pct": 72,
       "review_count": 2848
+    },
+    {
+      "appid": "1020790",
+      "name": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS",
+      "discount_pct": 75,
+      "final_price": "$14.99",
+      "original_price": "$59.99",
+      "url": "https://store.steampowered.com/app/1020790/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1020790/header.jpg",
+      "review_label": "Mixed",
+      "review_pct": 57,
+      "review_count": 1551
     },
     {
       "appid": "1498570",
@@ -336,7 +324,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/357190/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 92,
-      "review_count": 4283
+      "review_count": 4285
     },
     {
       "appid": "1602010",
@@ -360,7 +348,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/502800/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 94,
-      "review_count": 1492
+      "review_count": 1493
     },
     {
       "appid": "3717070",
@@ -372,31 +360,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3717070/header.jpg",
       "review_label": "Mixed",
       "review_pct": 56,
-      "review_count": 2062
-    },
-    {
-      "appid": "586200",
-      "name": "Street Fighter 30th Anniversary Collection",
-      "discount_pct": 67,
-      "final_price": "$9.89",
-      "original_price": "$29.99",
-      "url": "https://store.steampowered.com/app/586200/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/586200/header.jpg",
-      "review_label": "Mixed",
-      "review_pct": 69,
-      "review_count": 1371
-    },
-    {
-      "appid": "94400",
-      "name": "Nidhogg",
-      "discount_pct": 67,
-      "final_price": "$4.91",
-      "original_price": "$14.98",
-      "url": "https://store.steampowered.com/app/94400/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/94400/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 91,
-      "review_count": 4165
+      "review_count": 2063
     },
     {
       "appid": "1685750",
@@ -411,16 +375,28 @@
       "review_count": 837
     },
     {
-      "appid": "597170",
-      "name": "Clone Drone in the Danger Zone",
-      "discount_pct": 65,
-      "final_price": "$6.99",
-      "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/597170/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/597170/header.jpg",
-      "review_label": "Overwhelmingly Positive",
-      "review_pct": 96,
-      "review_count": 18250
+      "appid": "94400",
+      "name": "Nidhogg",
+      "discount_pct": 67,
+      "final_price": "$4.91",
+      "original_price": "$14.98",
+      "url": "https://store.steampowered.com/app/94400/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/94400/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 91,
+      "review_count": 4166
+    },
+    {
+      "appid": "586200",
+      "name": "Street Fighter 30th Anniversary Collection",
+      "discount_pct": 67,
+      "final_price": "$9.89",
+      "original_price": "$29.99",
+      "url": "https://store.steampowered.com/app/586200/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/586200/header.jpg",
+      "review_label": "Mixed",
+      "review_pct": 69,
+      "review_count": 1371
     },
     {
       "appid": "1546400",
@@ -435,6 +411,18 @@
       "review_count": 1385
     },
     {
+      "appid": "597170",
+      "name": "Clone Drone in the Danger Zone",
+      "discount_pct": 65,
+      "final_price": "$6.99",
+      "original_price": "$19.99",
+      "url": "https://store.steampowered.com/app/597170/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/597170/header.jpg",
+      "review_label": "Overwhelmingly Positive",
+      "review_pct": 96,
+      "review_count": 18252
+    },
+    {
       "appid": "2634890",
       "name": "MARVEL vs. CAPCOM Fighting Collection: Arcade Classics",
       "discount_pct": 60,
@@ -444,7 +432,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/2634890/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 93,
-      "review_count": 1666
+      "review_count": 1667
     },
     {
       "appid": "1451190",
@@ -468,7 +456,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/674940/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 94,
-      "review_count": 52719
+      "review_count": 52717
     },
     {
       "appid": "1329500",
@@ -480,7 +468,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1329500/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 94,
-      "review_count": 2879
+      "review_count": 2878
     },
     {
       "appid": "234670",
