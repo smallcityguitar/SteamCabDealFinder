@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:55:33.291963+00:00",
+  "updated_at": "2026-12-30T03:56:14.762017+00:00",
   "min_discount": 60,
   "deals": [
     {
@@ -12,7 +12,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1372280/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 92,
-      "review_count": 5452
+      "review_count": 5453
     },
     {
       "appid": "976310",
@@ -24,7 +24,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 86,
-      "review_count": 26235
+      "review_count": 26236
     },
     {
       "appid": "627270",
@@ -156,7 +156,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 88,
-      "review_count": 89111
+      "review_count": 89112
     },
     {
       "appid": "222440",
@@ -171,18 +171,6 @@
       "review_count": 1049
     },
     {
-      "appid": "571260",
-      "name": "THE KING OF FIGHTERS XIV STEAM EDITION",
-      "discount_pct": 85,
-      "final_price": "$8.99",
-      "original_price": "$59.99",
-      "url": "https://store.steampowered.com/app/571260/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/571260/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 82,
-      "review_count": 649
-    },
-    {
       "appid": "678950",
       "name": "DRAGON BALL FighterZ",
       "discount_pct": 84,
@@ -192,7 +180,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/678950/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 91,
-      "review_count": 26412
+      "review_count": 26413
     },
     {
       "appid": "1372110",
@@ -255,6 +243,18 @@
       "review_count": 346
     },
     {
+      "appid": "536560",
+      "name": "CHAOS CODE -NEW SIGN OF CATASTROPHE-",
+      "discount_pct": 80,
+      "final_price": "$3.99",
+      "original_price": "$19.99",
+      "url": "https://store.steampowered.com/app/536560/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/536560/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 90,
+      "review_count": 254
+    },
+    {
       "appid": "2492040",
       "name": "FATAL FURY: City of the Wolves",
       "discount_pct": 75,
@@ -276,7 +276,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1689620/header.jpg",
       "review_label": "Mostly Positive",
       "review_pct": 72,
-      "review_count": 2848
+      "review_count": 2849
     },
     {
       "appid": "1020790",
@@ -312,7 +312,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1877020/header.jpg",
       "review_label": "Mixed",
       "review_pct": 60,
-      "review_count": 2165
+      "review_count": 2166
     },
     {
       "appid": "357190",
@@ -363,18 +363,6 @@
       "review_count": 2065
     },
     {
-      "appid": "94400",
-      "name": "Nidhogg",
-      "discount_pct": 67,
-      "final_price": "$4.91",
-      "original_price": "$14.98",
-      "url": "https://store.steampowered.com/app/94400/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/94400/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 91,
-      "review_count": 4166
-    },
-    {
       "appid": "586200",
       "name": "Street Fighter 30th Anniversary Collection",
       "discount_pct": 67,
@@ -387,6 +375,18 @@
       "review_count": 1371
     },
     {
+      "appid": "1685750",
+      "name": "Capcom Fighting Collection",
+      "discount_pct": 67,
+      "final_price": "$9.89",
+      "original_price": "$29.99",
+      "url": "https://store.steampowered.com/app/1685750/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1685750/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 91,
+      "review_count": 837
+    },
+    {
       "appid": "1546400",
       "name": "GigaBash",
       "discount_pct": 65,
@@ -396,7 +396,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1546400/header.jpg",
       "review_label": "Overwhelmingly Positive",
       "review_pct": 95,
-      "review_count": 1385
+      "review_count": 1386
     },
     {
       "appid": "597170",
@@ -408,7 +408,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/597170/header.jpg",
       "review_label": "Overwhelmingly Positive",
       "review_pct": 96,
-      "review_count": 18253
+      "review_count": 18254
     },
     {
       "appid": "2634890",
@@ -420,7 +420,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/2634890/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 93,
-      "review_count": 1667
+      "review_count": 1668
     },
     {
       "appid": "1451190",
@@ -432,7 +432,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1451190/header.jpg",
       "review_label": "Mixed",
       "review_pct": 58,
-      "review_count": 14080
+      "review_count": 14081
     },
     {
       "appid": "674940",
@@ -481,6 +481,18 @@
       "review_label": "Very Positive",
       "review_pct": 89,
       "review_count": 1011
+    },
+    {
+      "appid": "1659600",
+      "name": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
+      "discount_pct": 60,
+      "final_price": "$15.99",
+      "original_price": "$39.99",
+      "url": "https://store.steampowered.com/app/1659600/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1659600/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 87,
+      "review_count": 820
     }
   ]
 }
