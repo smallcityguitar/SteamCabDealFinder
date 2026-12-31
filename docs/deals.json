@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T04:02:20.803219+00:00",
+  "updated_at": "2026-12-31T13:35:47.208968+00:00",
   "min_discount": 60,
   "deals": [
     {
@@ -12,7 +12,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1372280/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 92,
-      "review_count": 5467
+      "review_count": 5470
     },
     {
       "appid": "976310",
@@ -24,19 +24,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 86,
-      "review_count": 26239
-    },
-    {
-      "appid": "627270",
-      "name": "Injustice\u2122 2",
-      "discount_pct": 90,
-      "final_price": "$4.99",
-      "original_price": "$49.99",
-      "url": "https://store.steampowered.com/app/627270/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/627270/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 85,
-      "review_count": 7054
+      "review_count": 26240
     },
     {
       "appid": "544750",
@@ -48,7 +36,19 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/544750/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 83,
-      "review_count": 5859
+      "review_count": 5860
+    },
+    {
+      "appid": "627270",
+      "name": "Injustice\u2122 2",
+      "discount_pct": 90,
+      "final_price": "$4.99",
+      "original_price": "$49.99",
+      "url": "https://store.steampowered.com/app/627270/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/627270/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 85,
+      "review_count": 7055
     },
     {
       "appid": "245170",
@@ -60,7 +60,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/245170/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 86,
-      "review_count": 11999
+      "review_count": 11998
     },
     {
       "appid": "425220",
@@ -73,18 +73,6 @@
       "review_label": "Mostly Positive",
       "review_pct": 79,
       "review_count": 910
-    },
-    {
-      "appid": "565170",
-      "name": "Blade Strangers",
-      "discount_pct": 90,
-      "final_price": "$1.99",
-      "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/565170/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/565170/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 81,
-      "review_count": 374
     },
     {
       "appid": "1058450",
@@ -108,7 +96,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/45760/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 90,
-      "review_count": 5338
+      "review_count": 5339
     },
     {
       "appid": "1971870",
@@ -120,7 +108,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1971870/header.jpg",
       "review_label": "Mostly Positive",
       "review_pct": 73,
-      "review_count": 17905
+      "review_count": 17908
     },
     {
       "appid": "389730",
@@ -132,19 +120,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/389730/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 91,
-      "review_count": 31484
-    },
-    {
-      "appid": "976310,1054480,1273971,1449880",
-      "name": "Mortal Kombat 11 Ultimate",
-      "discount_pct": 85,
-      "final_price": "$8.99",
-      "original_price": "$59.99",
-      "url": "https://store.steampowered.com/app/976310,1054480,1273971,1449880/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 88,
-      "review_count": 89121
+      "review_count": 31485
     },
     {
       "appid": "242700",
@@ -157,6 +133,18 @@
       "review_label": "Very Positive",
       "review_pct": 82,
       "review_count": 3955
+    },
+    {
+      "appid": "976310,1054480,1273971,1449880",
+      "name": "Mortal Kombat 11 Ultimate",
+      "discount_pct": 85,
+      "final_price": "$8.99",
+      "original_price": "$59.99",
+      "url": "https://store.steampowered.com/app/976310,1054480,1273971,1449880/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/976310,1054480,1273971,1449880/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 88,
+      "review_count": 89123
     },
     {
       "appid": "571260",
@@ -204,7 +192,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/678950/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 91,
-      "review_count": 26414
+      "review_count": 26415
     },
     {
       "appid": "1372110",
@@ -216,7 +204,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1372110/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 89,
-      "review_count": 6233
+      "review_count": 6237
     },
     {
       "appid": "307780",
@@ -228,19 +216,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/307780/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 81,
-      "review_count": 12017
-    },
-    {
-      "appid": "493840",
-      "name": "Marvel vs. Capcom: Infinite",
-      "discount_pct": 80,
-      "final_price": "$7.99",
-      "original_price": "$39.99",
-      "url": "https://store.steampowered.com/app/493840/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/493840/header.jpg",
-      "review_label": "Mixed",
-      "review_pct": 66,
-      "review_count": 1427
+      "review_count": 12018
     },
     {
       "appid": "307780,347880,524620",
@@ -253,6 +229,18 @@
       "review_label": "Very Positive",
       "review_pct": 88,
       "review_count": 40633
+    },
+    {
+      "appid": "493840",
+      "name": "Marvel vs. Capcom: Infinite",
+      "discount_pct": 80,
+      "final_price": "$7.99",
+      "original_price": "$39.99",
+      "url": "https://store.steampowered.com/app/493840/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/493840/header.jpg",
+      "review_label": "Mixed",
+      "review_pct": 66,
+      "review_count": 1427
     },
     {
       "appid": "661990",
@@ -276,7 +264,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/2492040/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 81,
-      "review_count": 1806
+      "review_count": 1807
     },
     {
       "appid": "1689620",
@@ -288,7 +276,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1689620/header.jpg",
       "review_label": "Mostly Positive",
       "review_pct": 72,
-      "review_count": 2850
+      "review_count": 2851
     },
     {
       "appid": "1020790",
@@ -315,18 +303,6 @@
       "review_count": 2826
     },
     {
-      "appid": "1877020",
-      "name": "Jujutsu Kaisen Cursed Clash",
-      "discount_pct": 75,
-      "final_price": "$14.99",
-      "original_price": "$59.99",
-      "url": "https://store.steampowered.com/app/1877020/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1877020/header.jpg",
-      "review_label": "Mixed",
-      "review_pct": 60,
-      "review_count": 2168
-    },
-    {
       "appid": "357190",
       "name": "ULTIMATE MARVEL VS. CAPCOM 3",
       "discount_pct": 70,
@@ -336,7 +312,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/357190/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 92,
-      "review_count": 4287
+      "review_count": 4288
     },
     {
       "appid": "1602010",
@@ -348,7 +324,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1602010/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 87,
-      "review_count": 2645
+      "review_count": 2646
     },
     {
       "appid": "502800",
@@ -360,7 +336,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/502800/header.jpg",
       "review_label": "Very Positive",
       "review_pct": 94,
-      "review_count": 1493
+      "review_count": 1495
     },
     {
       "appid": "3717070",
@@ -372,7 +348,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/3717070/header.jpg",
       "review_label": "Mixed",
       "review_pct": 56,
-      "review_count": 2073
+      "review_count": 2075
     },
     {
       "appid": "586200",
@@ -396,7 +372,7 @@
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/597170/header.jpg",
       "review_label": "Overwhelmingly Positive",
       "review_pct": 96,
-      "review_count": 18259
+      "review_count": 18261
     },
     {
       "appid": "1546400",
@@ -459,18 +435,6 @@
       "review_count": 2881
     },
     {
-      "appid": "234670",
-      "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst HD",
-      "discount_pct": 60,
-      "final_price": "$7.99",
-      "original_price": "$19.99",
-      "url": "https://store.steampowered.com/app/234670/",
-      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/234670/header.jpg",
-      "review_label": "Very Positive",
-      "review_pct": 89,
-      "review_count": 3483
-    },
-    {
       "appid": "543870",
       "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 2",
       "discount_pct": 60,
@@ -481,6 +445,18 @@
       "review_label": "Very Positive",
       "review_pct": 89,
       "review_count": 1012
+    },
+    {
+      "appid": "234670",
+      "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst HD",
+      "discount_pct": 60,
+      "final_price": "$7.99",
+      "original_price": "$19.99",
+      "url": "https://store.steampowered.com/app/234670/",
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/234670/header.jpg",
+      "review_label": "Very Positive",
+      "review_pct": 89,
+      "review_count": 3483
     },
     {
       "appid": "495140",
